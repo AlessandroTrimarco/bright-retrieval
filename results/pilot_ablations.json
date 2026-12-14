@@ -1,0 +1,331 @@
+{
+  "note": "nDCG@10 and Recall@50 in %, original labels. Pilot queries are part of the test set.",
+  "first_stage": {
+    "bm25_original": {
+      "biology": {
+        "n": 75,
+        "nDCG@10": 18.0,
+        "Recall@50": 37.0
+      },
+      "leetcode": {
+        "n": 75,
+        "nDCG@10": 28.5,
+        "Recall@50": 50.2
+      }
+    },
+    "bm25_claude3opus": {
+      "biology": {
+        "n": 75,
+        "nDCG@10": 54.8,
+        "Recall@50": 80.7
+      },
+      "leetcode": {
+        "n": 75,
+        "nDCG@10": 21.2,
+        "Recall@50": 38.3
+      }
+    },
+    "bm25_haiku_reason": {
+      "biology": {
+        "n": 75,
+        "nDCG@10": 60.7,
+        "Recall@50": 85.6
+      },
+      "leetcode": {
+        "n": 75,
+        "nDCG@10": 22.6,
+        "Recall@50": 42.1
+      }
+    },
+    "bm25_haiku_concat": {
+      "biology": {
+        "n": 75,
+        "nDCG@10": 62.4,
+        "Recall@50": 85.4
+      },
+      "leetcode": {
+        "n": 75,
+        "nDCG@10": 30.1,
+        "Recall@50": 57.6
+      }
+    },
+    "bm25_sonnet_concat": {
+      "biology": {
+        "n": 75,
+        "nDCG@10": 62.0,
+        "Recall@50": 87.4
+      },
+      "leetcode": {
+        "n": 75,
+        "nDCG@10": 30.7,
+        "Recall@50": 58.7
+      }
+    },
+    "bm25_opus_concat": {
+      "biology": {
+        "n": 75,
+        "nDCG@10": 61.9,
+        "Recall@50": 87.3
+      },
+      "leetcode": {
+        "n": 75,
+        "nDCG@10": 33.1,
+        "Recall@50": 62.3
+      }
+    },
+    "rrf": {
+      "biology": {
+        "n": 75,
+        "nDCG@10": 41.4,
+        "Recall@50": 80.0
+      },
+      "leetcode": {
+        "n": 75,
+        "nDCG@10": 32.0,
+        "Recall@50": 49.3
+      }
+    },
+    "rrf3": {
+      "biology": {
+        "n": 75,
+        "nDCG@10": 47.8,
+        "Recall@50": 84.0
+      },
+      "leetcode": {
+        "n": 75,
+        "nDCG@10": 32.0,
+        "Recall@50": 54.4
+      }
+    }
+  },
+  "fusion": {
+    "first stage only": {
+      "biology": {
+        "n": 75,
+        "nDCG@10": 62.4,
+        "Recall@50": 85.4
+      },
+      "leetcode": {
+        "n": 75,
+        "nDCG@10": 30.1,
+        "Recall@50": 57.6
+      }
+    },
+    "grade first (pure rerank)": {
+      "biology": {
+        "n": 75,
+        "nDCG@10": 56.8,
+        "Recall@50": 85.4
+      },
+      "leetcode": {
+        "n": 75,
+        "nDCG@10": 41.3,
+        "Recall@50": 57.6
+      }
+    },
+    "RRF k=60": {
+      "biology": {
+        "n": 75,
+        "nDCG@10": 62.3,
+        "Recall@50": 85.4
+      },
+      "leetcode": {
+        "n": 75,
+        "nDCG@10": 35.4,
+        "Recall@50": 57.6
+      }
+    },
+    "RRF k=10 (chosen)": {
+      "biology": {
+        "n": 75,
+        "nDCG@10": 63.1,
+        "Recall@50": 85.4
+      },
+      "leetcode": {
+        "n": 75,
+        "nDCG@10": 37.0,
+        "Recall@50": 57.6
+      }
+    }
+  },
+  "paired": {
+    "rerank_haiku_orig": {
+      "biology": {
+        "bm25_original": {
+          "n": 50,
+          "nDCG@10": 15.8,
+          "Recall@50": 35.5
+        },
+        "rerank_haiku_concat_hint": {
+          "n": 50,
+          "nDCG@10": 65.0,
+          "Recall@50": 88.0
+        },
+        "rerank_haiku_concat_hint@grade": {
+          "n": 50,
+          "nDCG@10": 60.5,
+          "Recall@50": 88.0
+        },
+        "rerank_haiku_orig": {
+          "n": 50,
+          "nDCG@10": 21.4,
+          "Recall@50": 35.5
+        },
+        "rerank_haiku_orig@grade": {
+          "n": 50,
+          "nDCG@10": 25.5,
+          "Recall@50": 35.5
+        },
+        "bm25_haiku_concat": {
+          "n": 50,
+          "nDCG@10": 64.8,
+          "Recall@50": 88.0
+        }
+      },
+      "leetcode": {
+        "bm25_original": {
+          "n": 50,
+          "nDCG@10": 32.1,
+          "Recall@50": 53.3
+        },
+        "rerank_haiku_concat_hint": {
+          "n": 50,
+          "nDCG@10": 40.2,
+          "Recall@50": 58.3
+        },
+        "rerank_haiku_concat_hint@grade": {
+          "n": 50,
+          "nDCG@10": 41.4,
+          "Recall@50": 58.3
+        },
+        "rerank_haiku_orig": {
+          "n": 50,
+          "nDCG@10": 38.0,
+          "Recall@50": 53.3
+        },
+        "rerank_haiku_orig@grade": {
+          "n": 50,
+          "nDCG@10": 43.4,
+          "Recall@50": 53.3
+        },
+        "bm25_haiku_concat": {
+          "n": 50,
+          "nDCG@10": 33.4,
+          "Recall@50": 58.3
+        }
+      }
+    },
+    "rerank_haiku_concat": {
+      "biology": {
+        "bm25_haiku_concat": {
+          "n": 25,
+          "nDCG@10": 71.1,
+          "Recall@50": 85.4
+        },
+        "rerank_haiku_concat_hint": {
+          "n": 25,
+          "nDCG@10": 68.4,
+          "Recall@50": 85.4
+        },
+        "rerank_haiku_concat_hint@grade": {
+          "n": 25,
+          "nDCG@10": 62.3,
+          "Recall@50": 85.4
+        },
+        "rerank_haiku_concat": {
+          "n": 25,
+          "nDCG@10": 66.7,
+          "Recall@50": 85.4
+        },
+        "rerank_haiku_concat@grade": {
+          "n": 25,
+          "nDCG@10": 59.5,
+          "Recall@50": 85.4
+        }
+      },
+      "leetcode": {
+        "bm25_haiku_concat": {
+          "n": 25,
+          "nDCG@10": 35.2,
+          "Recall@50": 52.3
+        },
+        "rerank_haiku_concat_hint": {
+          "n": 25,
+          "nDCG@10": 40.0,
+          "Recall@50": 52.3
+        },
+        "rerank_haiku_concat_hint@grade": {
+          "n": 25,
+          "nDCG@10": 40.4,
+          "Recall@50": 52.3
+        },
+        "rerank_haiku_concat": {
+          "n": 25,
+          "nDCG@10": 41.3,
+          "Recall@50": 52.3
+        },
+        "rerank_haiku_concat@grade": {
+          "n": 25,
+          "nDCG@10": 41.6,
+          "Recall@50": 52.3
+        }
+      }
+    },
+    "rerank_sonnet_concat_hint": {
+      "biology": {
+        "bm25_haiku_concat": {
+          "n": 20,
+          "nDCG@10": 72.8,
+          "Recall@50": 86.7
+        },
+        "rerank_haiku_concat_hint": {
+          "n": 20,
+          "nDCG@10": 70.0,
+          "Recall@50": 86.7
+        },
+        "rerank_haiku_concat_hint@grade": {
+          "n": 20,
+          "nDCG@10": 64.9,
+          "Recall@50": 86.7
+        },
+        "rerank_sonnet_concat_hint": {
+          "n": 20,
+          "nDCG@10": 71.0,
+          "Recall@50": 86.7
+        },
+        "rerank_sonnet_concat_hint@grade": {
+          "n": 20,
+          "nDCG@10": 64.7,
+          "Recall@50": 86.7
+        }
+      },
+      "leetcode": {
+        "bm25_haiku_concat": {
+          "n": 20,
+          "nDCG@10": 39.0,
+          "Recall@50": 55.4
+        },
+        "rerank_haiku_concat_hint": {
+          "n": 20,
+          "nDCG@10": 43.5,
+          "Recall@50": 55.4
+        },
+        "rerank_haiku_concat_hint@grade": {
+          "n": 20,
+          "nDCG@10": 45.2,
+          "Recall@50": 55.4
+        },
+        "rerank_sonnet_concat_hint": {
+          "n": 20,
+          "nDCG@10": 42.9,
+          "Recall@50": 55.4
+        },
+        "rerank_sonnet_concat_hint@grade": {
+          "n": 20,
+          "nDCG@10": 42.8,
+          "Recall@50": 55.4
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{"domain": "economics", "usage": {"calls": 124, "model_seconds": 1371.4, "list_price_usd": 0.76, "by_stage": {"reason:claude-haiku-5-5": 21, "rerank:claude-haiku-5-5": 103}}, "wall_minutes": 12.1}
+{"domain": "psychology", "usage": {"calls": 122, "model_seconds": 1371.6, "list_price_usd": 0.74, "by_stage": {"reason:claude-haiku-5-5": 21, "rerank:claude-haiku-5-5": 101}}, "wall_minutes": 12.1}
+{"domain": "robotics", "usage": {"calls": 122, "model_seconds": 1502.9, "list_price_usd": 0.78, "by_stage": {"reason:claude-haiku-5-5": 21, "rerank:claude-haiku-5-5": 101}}, "wall_minutes": 13.0}
+{"domain": "stackoverflow", "usage": {"calls": 141, "model_seconds": 1657.2, "list_price_usd": 1.02, "by_stage": {"reason:claude-haiku-5-5": 24, "rerank:claude-haiku-5-5": 117}}, "wall_minutes": 15.9}
+{"domain": "sustainable_living", "usage": {"calls": 130, "model_seconds": 1992.7, "list_price_usd": 0.71, "by_stage": {"reason:claude-haiku-5-5": 22, "rerank:claude-haiku-5-5": 108}}, "wall_minutes": 17.2}
+{"domain": "earth_science", "usage": {"calls": 140, "model_seconds": 1777.6, "list_price_usd": 0.68, "by_stage": {"reason:claude-haiku-5-5": 24, "rerank:claude-haiku-5-5": 116}}, "wall_minutes": 16.6}
+{"domain": "pony", "usage": {"calls": 135, "model_seconds": 1765.7, "list_price_usd": 0.61, "by_stage": {"reason:claude-haiku-5-5": 23, "rerank:claude-haiku-5-5": 112}}, "wall_minutes": 15.0}
+{"domain": "theoremqa_theorems", "usage": {"calls": 92, "model_seconds": 865.0, "list_price_usd": 0.65, "by_stage": {"reason:claude-haiku-5-5": 16, "rerank:claude-haiku-5-5": 76}}, "wall_minutes": 8.1}
+{"domain": "aops", "usage": {"calls": 134, "model_seconds": 1302.7, "list_price_usd": 0.96, "by_stage": {"reason:claude-haiku-5-5": 23, "rerank:claude-haiku-5-5": 111}}, "wall_minutes": 13.7}
+{"domain": "theoremqa_questions", "usage": {"calls": 386, "model_seconds": 1698.8, "list_price_usd": 0.41, "by_stage": {"reason:claude-haiku-5-5": 39, "rerank:claude-haiku-5-5": 347}}, "wall_minutes": 17.0}
+{"domain": "theoremqa_questions", "usage": {"calls": 153, "model_seconds": 1680.3, "list_price_usd": 1.18, "by_stage": {"rerank:claude-haiku-5-5": 153}}, "wall_minutes": 14.3}
+{"domain": "biology", "usage": {"calls": 34, "model_seconds": 424.7, "list_price_usd": 0.14, "by_stage": {"reason:claude-haiku-5-5": 6, "rerank:claude-haiku-5-5": 28}}, "wall_minutes": 16.2}
+{"domain": "leetcode", "usage": {"calls": 81, "model_seconds": 816.3, "list_price_usd": 0.59, "by_stage": {"reason:claude-haiku-5-5": 14, "rerank:claude-haiku-5-5": 67}}, "wall_minutes": 42.4}

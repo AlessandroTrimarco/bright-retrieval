@@ -1,0 +1,23 @@
+# Python and tooling
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+
+# Raw BRIGHT data (downloaded by brightr.data) and BM25 runs (about 300 MB, rebuilt on CPU)
+/data/
+/runs/
+
+# Local clone of the BRIGHT code, read for reference only (brightr/metrics.py cites what was copied)
+/vendor/
+
+# Raw logs: the private call log and run logs. The published call log is results/llm_calls.jsonl.
+/logs/
+*.log
+
+# Interrupted cache writes and local backups
+cache/**/*.tmp
+*.tmp
+.bak-*/

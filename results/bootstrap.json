@@ -1,0 +1,34 @@
+{
+  "note": "nDCG@10 points, 12-domain average, original labels, paired bootstrap with 2,000 resamples of queries within each domain (seed 0).",
+  "rerank_haiku_concat_hint - bm25_haiku_concat": {
+    "delta_points": 6.0,
+    "ci95_points": [
+      5.26,
+      6.76
+    ],
+    "share_of_resamples_below_zero": 0.0
+  },
+  "bm25_haiku_concat - bm25_original": {
+    "delta_points": 18.95,
+    "ci95_points": [
+      17.52,
+      20.44
+    ],
+    "share_of_resamples_below_zero": 0.0
+  },
+  "rerank_haiku_concat_hint - bm25_claude3opus": {
+    "delta_points": 12.67,
+    "ci95_points": [
+      11.08,
+      14.28
+    ],
+    "share_of_resamples_below_zero": 0.0
+  },
+  "rerank_haiku_concat_hint": {
+    "avg_nDCG@10": 39.46,
+    "ci95": [
+      37.7,
+      41.2
+    ]
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "total_calls": 1954,
+  "rejected_attempts": 315,
+  "by_stage": {
+    "reason:claude-haiku-5-5": {
+      "calls": 284,
+      "failed": 0,
+      "rejected_before_model": 9,
+      "model_seconds": 5392.6,
+      "input_tokens": 911658,
+      "output_tokens": 780418,
+      "list_price_usd": 0.66,
+      "models": [
+        "claude-haiku-5-5"
+      ]
+    },
+    "rerank:rerank_haiku_rrf_hint": {
+      "calls": 36,
+      "failed": 0,
+      "rejected_before_model": 0,
+      "model_seconds": 313.0,
+      "input_tokens": 487683,
+      "output_tokens": 46646,
+      "list_price_usd": 0.16,
+      "models": [
+        "claude-haiku-5-5"
+      ]
+    },
+    "rerank:rerank_haiku_concat_hint": {
+      "calls": 1384,
+      "failed": 0,
+      "rejected_before_model": 306,
+      "model_seconds": 13692.8,
+      "input_tokens": 30413594,
+      "output_tokens": 1503110,
+      "list_price_usd": 9.61,
+      "models": [
+        "claude-haiku-5-5"
+      ]
+    },
+    "rerank:rerank_haiku_concat": {
+      "calls": 50,
+      "failed": 0,
+      "rejected_before_model": 0,
+      "model_seconds": 344.1,
+      "input_tokens": 991127,
+      "output_tokens": 46411,
+      "list_price_usd": 0.31,
+      "models": [
+        "claude-haiku-5-5"
+      ]
+    },
+    "rerank:rerank_haiku_orig": {
+      "calls": 100,
+      "failed": 0,
+      "rejected_before_model": 0,
+      "model_seconds": 640.9,
+      "input_tokens": 1876097,
+      "output_tokens": 74191,
+      "list_price_usd": 0.59,
+      "models": [
+        "claude-haiku-5-5"
+      ]
+    },
+    "rerank:rerank_sonnet_concat_hint": {
+      "calls": 40,
+      "failed": 0,
+      "rejected_before_model": 0,
+      "model_seconds": 177.6,
+      "input_tokens": 798573,
+      "output_tokens": 6332,
+      "list_price_usd": 3.24,
+      "models": [
+        "claude-sonnet-5-5"
+      ]
+    },
+    "reason:claude-sonnet-5-5": {
+      "calls": 30,
+      "failed": 0,
+      "rejected_before_model": 0,
+      "model_seconds": 349.5,
+      "input_tokens": 114348,
+      "output_tokens": 35915,
+      "list_price_usd": 0.76,
+      "models": [
+        "claude-sonnet-5-5"
+      ]
+    },
+    "reason:claude-opus-5-5": {
+      "calls": 30,
+      "failed": 0,
+      "rejected_before_model": 0,
+      "model_seconds": 509.4,
+      "input_tokens": 114236,
+      "output_tokens": 49161,
+      "list_price_usd": 1.78,
+      "models": [
+        "claude-opus-5-5"
+      ]
+    }
+  },
+  "note": "total_calls counts calls that reached the model (the 2,000-call budget). rejected_attempts were refused by Claude Code before any model time (duration_api_ms 0, zero tokens) during a subscription usage-limit window on 2026-12-13 and were retried later. The rerank:rerank_haiku_rrf_hint calls belong to a first pilot attempt on RRF candidates that was stopped and discarded when BM25-only results showed the concatenated query is the better first stage."
+}

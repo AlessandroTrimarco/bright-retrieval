@@ -1,0 +1,9 @@
+[project]
+name = "bright-retrieval"
+version = "0.1.0"
+description = "BRIGHT reasoning-intensive retrieval with BM25 and Claude: reasoned queries, RRF and a listwise reranker"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

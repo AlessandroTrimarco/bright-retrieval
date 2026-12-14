@@ -1,0 +1,148 @@
+{
+  "source": "https://brightbenchmark.github.io/",
+  "retrieved": "2026-12-13",
+  "metric": "average nDCG@10 over the 12 short-document domains",
+  "note": "Selected rows copied from the public short-document leaderboard on the retrieval date (rechecked 2026-12-13 twice, unchanged since 2026-12-12; rank 17 added on the second check because the 95% interval now reaches rank 16). The full board has 113 entries. Among them, only the 2024 entries name a Claude model; the best of those is BM25 with Claude-3-Opus reasoning (26.8). Most 2025-2026 entries do not name their LLM in the listing.",
+  "entries": [
+    {
+      "rank": 1,
+      "system": "GRAIL",
+      "date": "2026-11-10",
+      "score": 69.4
+    },
+    {
+      "rank": 2,
+      "system": "Mira-Reasoning-Retrieval (Forward AI Labs)",
+      "date": "2026-04-22",
+      "score": 66.9
+    },
+    {
+      "rank": 3,
+      "system": "INF-X-Retriever (INF)",
+      "date": "2025-12-20",
+      "score": 63.4
+    },
+    {
+      "rank": 4,
+      "system": "RakanEmbed4B (RakanLabs)",
+      "date": "2026-03-20",
+      "score": 52.4
+    },
+    {
+      "rank": 5,
+      "system": "NeMo Retriever's Agentic Retrieval (NVIDIA)",
+      "date": "2026-03-13",
+      "score": 50.9
+    },
+    {
+      "rank": 6,
+      "system": "DIVER-v3-GroupRank (Ant Group & Sun Yat-sen University)",
+      "date": "2025-11-13",
+      "score": 46.8
+    },
+    {
+      "rank": 7,
+      "system": "BGE-Reasoner-0928 (USTC & BUPT & BAAI)",
+      "date": "2025-10-13",
+      "score": 46.4
+    },
+    {
+      "rank": 8,
+      "system": "Lattice Hierarchical Retrieval (UT Austin & UCLA & Google)",
+      "date": "2025-10-17",
+      "score": 42.1
+    },
+    {
+      "rank": 9,
+      "system": "ReasonRank (rerank RaDer) (RUC & Baidu & CMU)",
+      "date": "2025-08-09",
+      "score": 40.8
+    },
+    {
+      "rank": 10,
+      "system": "XRR2 (Jataware)",
+      "date": "2025-06-02",
+      "score": 40.3,
+      "code": "https://github.com/jataware/XRR2",
+      "method": "GPT-4o query expansion, BM25 top 100, Gemini 2.5 Flash listwise rerank (39.673 per its README), plus a second rerank pass (40.258)"
+    },
+    {
+      "rank": 11,
+      "system": "MRE-T1 (Forward AI Labs)",
+      "date": "2026-04-01",
+      "score": 39.6
+    },
+    {
+      "rank": 12,
+      "system": "RaDeR with Qwen reranking (UMass Amherst CIIR)",
+      "date": "2025-06-05",
+      "score": 39.2
+    },
+    {
+      "rank": 13,
+      "system": "ReasonIR with Rank-R1 (CSIRO, Waterloo, UQ)",
+      "date": "2025-05-29",
+      "score": 38.8
+    },
+    {
+      "rank": 14,
+      "system": "ReasonIR with TongSearch Reasoner 7B reasoning and reranker (BIGAI)",
+      "date": "2025-06-04",
+      "score": 38.3
+    },
+    {
+      "rank": 15,
+      "system": "BGE-Reasoner-Embed-0928 (USTC & BUPT & BAAI)",
+      "date": "2025-10-13",
+      "score": 38.1
+    },
+    {
+      "rank": 16,
+      "system": "BM25 with GPT4 reasoning and Qwen QWQ reranking (NomicAI)",
+      "date": "2025-05-14",
+      "score": 37.8
+    },
+    {
+      "rank": 17,
+      "system": "ReasonIR with reranker (Meta, University of Washington, etc.)",
+      "date": "2025-04-29",
+      "score": 36.9
+    },
+    {
+      "rank": 18,
+      "system": "JudgeRank",
+      "date": "2024-10-22",
+      "score": 35.8
+    },
+    {
+      "rank": 20,
+      "system": "BM25 with GPT-4 reasoning and top-100 reranking by Llama-3.1-70B (Salesforce Research)",
+      "date": "2024-08-28",
+      "score": 30.4
+    },
+    {
+      "rank": 25,
+      "system": "BM25 with gpt-4-0125-preview reasoning (Microsoft)",
+      "date": "2024-07-11",
+      "score": 27.0
+    },
+    {
+      "rank": 27,
+      "system": "BM25 with Claude-3-Opus reasoning (Microsoft)",
+      "date": "2024-07-11",
+      "score": 26.8
+    },
+    {
+      "rank": 96,
+      "system": "BM25, top-100 reranking by gpt-4-0125-preview (Microsoft)",
+      "date": "2024-07-11",
+      "score": 17.0
+    },
+    {
+      "rank": 107,
+      "system": "BM25 (Microsoft)",
+      "date": "2024-07-11",
+      "score": 14.5
+    }
+  ]
+}

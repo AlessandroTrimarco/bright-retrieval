@@ -1,0 +1,1556 @@
+{
+  "bm25_original": {
+    "biology": {
+      "n": 103,
+      "original": {
+        "nDCG@10": 0.18891,
+        "Recall@10": 0.21701,
+        "Recall@50": 0.369,
+        "Recall@100": 0.45349,
+        "MRR": 0.26832
+      },
+      "corrected": {
+        "nDCG@10": 0.19077,
+        "Recall@10": 0.21569,
+        "Recall@50": 0.36888,
+        "Recall@100": 0.45361,
+        "MRR": 0.27317
+      }
+    },
+    "earth_science": {
+      "n": 116,
+      "original": {
+        "nDCG@10": 0.27174,
+        "Recall@10": 0.31862,
+        "Recall@50": 0.533,
+        "Recall@100": 0.59958,
+        "MRR": 0.37953
+      },
+      "corrected": {
+        "nDCG@10": 0.27711,
+        "Recall@10": 0.32265,
+        "Recall@50": 0.53702,
+        "Recall@100": 0.6036,
+        "MRR": 0.38385
+      }
+    },
+    "economics": {
+      "n": 103,
+      "original": {
+        "nDCG@10": 0.1487,
+        "Recall@10": 0.16797,
+        "Recall@50": 0.3066,
+        "Recall@100": 0.37669,
+        "MRR": 0.18018
+      },
+      "corrected": {
+        "nDCG@10": 0.1487,
+        "Recall@10": 0.16797,
+        "Recall@50": 0.3066,
+        "Recall@100": 0.37669,
+        "MRR": 0.18018
+      }
+    },
+    "psychology": {
+      "n": 101,
+      "original": {
+        "nDCG@10": 0.12529,
+        "Recall@10": 0.15588,
+        "Recall@50": 0.32952,
+        "Recall@100": 0.40807,
+        "MRR": 0.16967
+      },
+      "corrected": {
+        "nDCG@10": 0.12529,
+        "Recall@10": 0.15588,
+        "Recall@50": 0.32952,
+        "Recall@100": 0.40807,
+        "MRR": 0.16967
+      }
+    },
+    "robotics": {
+      "n": 101,
+      "original": {
+        "nDCG@10": 0.13583,
+        "Recall@10": 0.19623,
+        "Recall@50": 0.35003,
+        "Recall@100": 0.46693,
+        "MRR": 0.167
+      },
+      "corrected": {
+        "nDCG@10": 0.13583,
+        "Recall@10": 0.19623,
+        "Recall@50": 0.35003,
+        "Recall@100": 0.46693,
+        "MRR": 0.167
+      }
+    },
+    "stackoverflow": {
+      "n": 117,
+      "original": {
+        "nDCG@10": 0.18435,
+        "Recall@10": 0.21347,
+        "Recall@50": 0.41233,
+        "Recall@100": 0.4597,
+        "MRR": 0.24807
+      },
+      "corrected": {
+        "nDCG@10": 0.18809,
+        "Recall@10": 0.21347,
+        "Recall@50": 0.41285,
+        "Recall@100": 0.46031,
+        "MRR": 0.24848
+      }
+    },
+    "sustainable_living": {
+      "n": 108,
+      "original": {
+        "nDCG@10": 0.14997,
+        "Recall@10": 0.21272,
+        "Recall@50": 0.38576,
+        "Recall@100": 0.46757,
+        "MRR": 0.1925
+      },
+      "corrected": {
+        "nDCG@10": 0.14997,
+        "Recall@10": 0.21272,
+        "Recall@50": 0.38576,
+        "Recall@100": 0.46757,
+        "MRR": 0.1925
+      }
+    },
+    "leetcode": {
+      "n": 142,
+      "original": {
+        "nDCG@10": 0.24369,
+        "Recall@10": 0.29472,
+        "Recall@50": 0.45599,
+        "Recall@100": 0.53756,
+        "MRR": 0.30449
+      },
+      "corrected": {
+        "nDCG@10": 0.24369,
+        "Recall@10": 0.29472,
+        "Recall@50": 0.45599,
+        "Recall@100": 0.53756,
+        "MRR": 0.30449
+      }
+    },
+    "pony": {
+      "n": 112,
+      "original": {
+        "nDCG@10": 0.07861,
+        "Recall@10": 0.04056,
+        "Recall@50": 0.16861,
+        "Recall@100": 0.2819,
+        "MRR": 0.20246
+      },
+      "corrected": {
+        "nDCG@10": 0.07861,
+        "Recall@10": 0.04056,
+        "Recall@50": 0.16861,
+        "Recall@100": 0.2819,
+        "MRR": 0.20246
+      }
+    },
+    "aops": {
+      "n": 111,
+      "original": {
+        "nDCG@10": 0.06198,
+        "Recall@10": 0.06017,
+        "Recall@50": 0.16141,
+        "Recall@100": 0.2174,
+        "MRR": 0.1387
+      },
+      "corrected": {
+        "nDCG@10": 0.06198,
+        "Recall@10": 0.06017,
+        "Recall@50": 0.16141,
+        "Recall@100": 0.2174,
+        "MRR": 0.1387
+      }
+    },
+    "theoremqa_questions": {
+      "n": 194,
+      "original": {
+        "nDCG@10": 0.10364,
+        "Recall@10": 0.1256,
+        "Recall@50": 0.17156,
+        "Recall@100": 0.21194,
+        "MRR": 0.12288
+      },
+      "corrected": {
+        "nDCG@10": 0.10364,
+        "Recall@10": 0.1256,
+        "Recall@50": 0.17156,
+        "Recall@100": 0.21194,
+        "MRR": 0.12288
+      }
+    },
+    "theoremqa_theorems": {
+      "n": 76,
+      "original": {
+        "nDCG@10": 0.04877,
+        "Recall@10": 0.09211,
+        "Recall@50": 0.15351,
+        "Recall@100": 0.18421,
+        "MRR": 0.04984
+      },
+      "corrected": {
+        "nDCG@10": 0.04877,
+        "Recall@10": 0.09211,
+        "Recall@50": 0.15351,
+        "Recall@100": 0.18421,
+        "MRR": 0.04984
+      }
+    },
+    "_summary": {
+      "original": {
+        "avg12": 14.51,
+        "stackexchange": 17.21,
+        "coding": 16.11,
+        "math": 7.15,
+        "unseen10": 13.09
+      },
+      "corrected": {
+        "avg12": 14.6,
+        "stackexchange": 17.37,
+        "coding": 16.11,
+        "math": 7.15,
+        "unseen10": 13.18
+      }
+    }
+  },
+  "bm25_claude3opus": {
+    "biology": {
+      "n": 103,
+      "original": {
+        "nDCG@10": 0.54206,
+        "Recall@10": 0.59902,
+        "Recall@50": 0.78483,
+        "Recall@100": 0.85821,
+        "MRR": 0.65333
+      },
+      "corrected": {
+        "nDCG@10": 0.55391,
+        "Recall@10": 0.60081,
+        "Recall@50": 0.78806,
+        "Recall@100": 0.86144,
+        "MRR": 0.66304
+      }
+    },
+    "earth_science": {
+      "n": 116,
+      "original": {
+        "nDCG@10": 0.52065,
+        "Recall@10": 0.54506,
+        "Recall@50": 0.72802,
+        "Recall@100": 0.77443,
+        "MRR": 0.65534
+      },
+      "corrected": {
+        "nDCG@10": 0.52656,
+        "Recall@10": 0.54908,
+        "Recall@50": 0.73204,
+        "Recall@100": 0.7773,
+        "MRR": 0.65965
+      }
+    },
+    "economics": {
+      "n": 103,
+      "original": {
+        "nDCG@10": 0.2347,
+        "Recall@10": 0.28403,
+        "Recall@50": 0.45482,
+        "Recall@100": 0.54088,
+        "MRR": 0.30418
+      },
+      "corrected": {
+        "nDCG@10": 0.2347,
+        "Recall@10": 0.28403,
+        "Recall@50": 0.45482,
+        "Recall@100": 0.54088,
+        "MRR": 0.30418
+      }
+    },
+    "psychology": {
+      "n": 101,
+      "original": {
+        "nDCG@10": 0.3838,
+        "Recall@10": 0.43876,
+        "Recall@50": 0.65883,
+        "Recall@100": 0.70631,
+        "MRR": 0.43516
+      },
+      "corrected": {
+        "nDCG@10": 0.3838,
+        "Recall@10": 0.43876,
+        "Recall@50": 0.65883,
+        "Recall@100": 0.70631,
+        "MRR": 0.43516
+      }
+    },
+    "robotics": {
+      "n": 101,
+      "original": {
+        "nDCG@10": 0.22482,
+        "Recall@10": 0.23665,
+        "Recall@50": 0.43484,
+        "Recall@100": 0.50825,
+        "MRR": 0.33379
+      },
+      "corrected": {
+        "nDCG@10": 0.22482,
+        "Recall@10": 0.23665,
+        "Recall@50": 0.43484,
+        "Recall@100": 0.50825,
+        "MRR": 0.33379
+      }
+    },
+    "stackoverflow": {
+      "n": 117,
+      "original": {
+        "nDCG@10": 0.24146,
+        "Recall@10": 0.29637,
+        "Recall@50": 0.51146,
+        "Recall@100": 0.58996,
+        "MRR": 0.29798
+      },
+      "corrected": {
+        "nDCG@10": 0.25003,
+        "Recall@10": 0.29694,
+        "Recall@50": 0.51092,
+        "Recall@100": 0.58943,
+        "MRR": 0.30678
+      }
+    },
+    "sustainable_living": {
+      "n": 108,
+      "original": {
+        "nDCG@10": 0.26003,
+        "Recall@10": 0.33926,
+        "Recall@50": 0.52775,
+        "Recall@100": 0.59621,
+        "MRR": 0.31377
+      },
+      "corrected": {
+        "nDCG@10": 0.26003,
+        "Recall@10": 0.33926,
+        "Recall@50": 0.52775,
+        "Recall@100": 0.59621,
+        "MRR": 0.31377
+      }
+    },
+    "leetcode": {
+      "n": 142,
+      "original": {
+        "nDCG@10": 0.20026,
+        "Recall@10": 0.23521,
+        "Recall@50": 0.37981,
+        "Recall@100": 0.41033,
+        "MRR": 0.25297
+      },
+      "corrected": {
+        "nDCG@10": 0.20026,
+        "Recall@10": 0.23521,
+        "Recall@50": 0.37981,
+        "Recall@100": 0.41033,
+        "MRR": 0.25297
+      }
+    },
+    "pony": {
+      "n": 112,
+      "original": {
+        "nDCG@10": 0.19626,
+        "Recall@10": 0.09046,
+        "Recall@50": 0.29497,
+        "Recall@100": 0.44012,
+        "MRR": 0.43044
+      },
+      "corrected": {
+        "nDCG@10": 0.19626,
+        "Recall@10": 0.09046,
+        "Recall@50": 0.29497,
+        "Recall@100": 0.44012,
+        "MRR": 0.43044
+      }
+    },
+    "aops": {
+      "n": 111,
+      "original": {
+        "nDCG@10": 0.04052,
+        "Recall@10": 0.04708,
+        "Recall@50": 0.12119,
+        "Recall@100": 0.17659,
+        "MRR": 0.08783
+      },
+      "corrected": {
+        "nDCG@10": 0.04052,
+        "Recall@10": 0.04708,
+        "Recall@50": 0.12119,
+        "Recall@100": 0.17659,
+        "MRR": 0.08783
+      }
+    },
+    "theoremqa_questions": {
+      "n": 194,
+      "original": {
+        "nDCG@10": 0.18999,
+        "Recall@10": 0.22079,
+        "Recall@50": 0.32424,
+        "Recall@100": 0.38395,
+        "MRR": 0.22109
+      },
+      "corrected": {
+        "nDCG@10": 0.18999,
+        "Recall@10": 0.22079,
+        "Recall@50": 0.32424,
+        "Recall@100": 0.38395,
+        "MRR": 0.22109
+      }
+    },
+    "theoremqa_theorems": {
+      "n": 76,
+      "original": {
+        "nDCG@10": 0.18103,
+        "Recall@10": 0.26206,
+        "Recall@50": 0.38925,
+        "Recall@100": 0.41338,
+        "MRR": 0.18078
+      },
+      "corrected": {
+        "nDCG@10": 0.18103,
+        "Recall@10": 0.26206,
+        "Recall@50": 0.38925,
+        "Recall@100": 0.41338,
+        "MRR": 0.18078
+      }
+    },
+    "_summary": {
+      "original": {
+        "avg12": 26.8,
+        "stackexchange": 34.39,
+        "coding": 19.83,
+        "math": 13.72,
+        "unseen10": 24.73
+      },
+      "corrected": {
+        "avg12": 27.02,
+        "stackexchange": 34.77,
+        "coding": 19.83,
+        "math": 13.72,
+        "unseen10": 24.88
+      }
+    }
+  },
+  "bm25_haiku_reason": {
+    "biology": {
+      "n": 103,
+      "original": {
+        "nDCG@10": 0.61325,
+        "Recall@10": 0.66029,
+        "Recall@50": 0.85124,
+        "Recall@100": 0.9144,
+        "MRR": 0.7267
+      },
+      "corrected": {
+        "nDCG@10": 0.62565,
+        "Recall@10": 0.66565,
+        "Recall@50": 0.85448,
+        "Recall@100": 0.91764,
+        "MRR": 0.73317
+      }
+    },
+    "earth_science": {
+      "n": 116,
+      "original": {
+        "nDCG@10": 0.5866,
+        "Recall@10": 0.60448,
+        "Recall@50": 0.78597,
+        "Recall@100": 0.82732,
+        "MRR": 0.72457
+      },
+      "corrected": {
+        "nDCG@10": 0.59235,
+        "Recall@10": 0.60851,
+        "Recall@50": 0.78999,
+        "Recall@100": 0.83135,
+        "MRR": 0.72888
+      }
+    },
+    "economics": {
+      "n": 103,
+      "original": {
+        "nDCG@10": 0.28268,
+        "Recall@10": 0.34128,
+        "Recall@50": 0.55587,
+        "Recall@100": 0.64875,
+        "MRR": 0.30925
+      },
+      "corrected": {
+        "nDCG@10": 0.28268,
+        "Recall@10": 0.34128,
+        "Recall@50": 0.55587,
+        "Recall@100": 0.64875,
+        "MRR": 0.30925
+      }
+    },
+    "psychology": {
+      "n": 101,
+      "original": {
+        "nDCG@10": 0.37881,
+        "Recall@10": 0.47099,
+        "Recall@50": 0.6622,
+        "Recall@100": 0.73687,
+        "MRR": 0.41532
+      },
+      "corrected": {
+        "nDCG@10": 0.37881,
+        "Recall@10": 0.47099,
+        "Recall@50": 0.6622,
+        "Recall@100": 0.73687,
+        "MRR": 0.41532
+      }
+    },
+    "robotics": {
+      "n": 101,
+      "original": {
+        "nDCG@10": 0.31424,
+        "Recall@10": 0.37038,
+        "Recall@50": 0.60944,
+        "Recall@100": 0.68449,
+        "MRR": 0.3904
+      },
+      "corrected": {
+        "nDCG@10": 0.31424,
+        "Recall@10": 0.37038,
+        "Recall@50": 0.60944,
+        "Recall@100": 0.68449,
+        "MRR": 0.3904
+      }
+    },
+    "stackoverflow": {
+      "n": 117,
+      "original": {
+        "nDCG@10": 0.38097,
+        "Recall@10": 0.46158,
+        "Recall@50": 0.70811,
+        "Recall@100": 0.80053,
+        "MRR": 0.4386
+      },
+      "corrected": {
+        "nDCG@10": 0.3924,
+        "Recall@10": 0.46102,
+        "Recall@50": 0.70814,
+        "Recall@100": 0.80058,
+        "MRR": 0.45186
+      }
+    },
+    "sustainable_living": {
+      "n": 108,
+      "original": {
+        "nDCG@10": 0.31105,
+        "Recall@10": 0.38164,
+        "Recall@50": 0.61383,
+        "Recall@100": 0.72176,
+        "MRR": 0.39135
+      },
+      "corrected": {
+        "nDCG@10": 0.31105,
+        "Recall@10": 0.38164,
+        "Recall@50": 0.61383,
+        "Recall@100": 0.72176,
+        "MRR": 0.39135
+      }
+    },
+    "leetcode": {
+      "n": 142,
+      "original": {
+        "nDCG@10": 0.22222,
+        "Recall@10": 0.26631,
+        "Recall@50": 0.42148,
+        "Recall@100": 0.48662,
+        "MRR": 0.27624
+      },
+      "corrected": {
+        "nDCG@10": 0.22222,
+        "Recall@10": 0.26631,
+        "Recall@50": 0.42148,
+        "Recall@100": 0.48662,
+        "MRR": 0.27624
+      }
+    },
+    "pony": {
+      "n": 112,
+      "original": {
+        "nDCG@10": 0.13377,
+        "Recall@10": 0.06757,
+        "Recall@50": 0.23828,
+        "Recall@100": 0.39094,
+        "MRR": 0.29187
+      },
+      "corrected": {
+        "nDCG@10": 0.13377,
+        "Recall@10": 0.06757,
+        "Recall@50": 0.23828,
+        "Recall@100": 0.39094,
+        "MRR": 0.29187
+      }
+    },
+    "aops": {
+      "n": 111,
+      "original": {
+        "nDCG@10": 0.08207,
+        "Recall@10": 0.09851,
+        "Recall@50": 0.18131,
+        "Recall@100": 0.26577,
+        "MRR": 0.15434
+      },
+      "corrected": {
+        "nDCG@10": 0.08207,
+        "Recall@10": 0.09851,
+        "Recall@50": 0.18131,
+        "Recall@100": 0.26577,
+        "MRR": 0.15434
+      }
+    },
+    "theoremqa_questions": {
+      "n": 194,
+      "original": {
+        "nDCG@10": 0.34766,
+        "Recall@10": 0.42488,
+        "Recall@50": 0.59401,
+        "Recall@100": 0.62923,
+        "MRR": 0.38184
+      },
+      "corrected": {
+        "nDCG@10": 0.34766,
+        "Recall@10": 0.42488,
+        "Recall@50": 0.59401,
+        "Recall@100": 0.62923,
+        "MRR": 0.38184
+      }
+    },
+    "theoremqa_theorems": {
+      "n": 76,
+      "original": {
+        "nDCG@10": 0.38832,
+        "Recall@10": 0.55388,
+        "Recall@50": 0.76676,
+        "Recall@100": 0.8125,
+        "MRR": 0.38254
+      },
+      "corrected": {
+        "nDCG@10": 0.38832,
+        "Recall@10": 0.55388,
+        "Recall@50": 0.76676,
+        "Recall@100": 0.8125,
+        "MRR": 0.38254
+      }
+    },
+    "_summary": {
+      "original": {
+        "avg12": 33.68,
+        "stackexchange": 40.97,
+        "coding": 17.8,
+        "math": 27.27,
+        "unseen10": 32.06
+      },
+      "corrected": {
+        "avg12": 33.93,
+        "stackexchange": 41.39,
+        "coding": 17.8,
+        "math": 27.27,
+        "unseen10": 32.23
+      }
+    }
+  },
+  "bm25_haiku_concat": {
+    "biology": {
+      "n": 103,
+      "original": {
+        "nDCG@10": 0.62426,
+        "Recall@10": 0.67342,
+        "Recall@50": 0.84407,
+        "Recall@100": 0.9089,
+        "MRR": 0.73568
+      },
+      "corrected": {
+        "nDCG@10": 0.63642,
+        "Recall@10": 0.67879,
+        "Recall@50": 0.8473,
+        "Recall@100": 0.91214,
+        "MRR": 0.74135
+      }
+    },
+    "earth_science": {
+      "n": 116,
+      "original": {
+        "nDCG@10": 0.60352,
+        "Recall@10": 0.62633,
+        "Recall@50": 0.78348,
+        "Recall@100": 0.8399,
+        "MRR": 0.7457
+      },
+      "corrected": {
+        "nDCG@10": 0.60926,
+        "Recall@10": 0.63036,
+        "Recall@50": 0.78751,
+        "Recall@100": 0.84277,
+        "MRR": 0.75001
+      }
+    },
+    "economics": {
+      "n": 103,
+      "original": {
+        "nDCG@10": 0.27514,
+        "Recall@10": 0.32564,
+        "Recall@50": 0.54938,
+        "Recall@100": 0.62831,
+        "MRR": 0.30423
+      },
+      "corrected": {
+        "nDCG@10": 0.27514,
+        "Recall@10": 0.32564,
+        "Recall@50": 0.54938,
+        "Recall@100": 0.62831,
+        "MRR": 0.30423
+      }
+    },
+    "psychology": {
+      "n": 101,
+      "original": {
+        "nDCG@10": 0.37301,
+        "Recall@10": 0.47005,
+        "Recall@50": 0.66276,
+        "Recall@100": 0.73278,
+        "MRR": 0.41503
+      },
+      "corrected": {
+        "nDCG@10": 0.37301,
+        "Recall@10": 0.47005,
+        "Recall@50": 0.66276,
+        "Recall@100": 0.73278,
+        "MRR": 0.41503
+      }
+    },
+    "robotics": {
+      "n": 101,
+      "original": {
+        "nDCG@10": 0.26777,
+        "Recall@10": 0.3288,
+        "Recall@50": 0.59848,
+        "Recall@100": 0.68536,
+        "MRR": 0.31646
+      },
+      "corrected": {
+        "nDCG@10": 0.26777,
+        "Recall@10": 0.3288,
+        "Recall@50": 0.59848,
+        "Recall@100": 0.68536,
+        "MRR": 0.31646
+      }
+    },
+    "stackoverflow": {
+      "n": 117,
+      "original": {
+        "nDCG@10": 0.35797,
+        "Recall@10": 0.44331,
+        "Recall@50": 0.65779,
+        "Recall@100": 0.75485,
+        "MRR": 0.41038
+      },
+      "corrected": {
+        "nDCG@10": 0.36984,
+        "Recall@10": 0.44275,
+        "Recall@50": 0.65724,
+        "Recall@100": 0.75483,
+        "MRR": 0.42358
+      }
+    },
+    "sustainable_living": {
+      "n": 108,
+      "original": {
+        "nDCG@10": 0.3162,
+        "Recall@10": 0.39637,
+        "Recall@50": 0.6543,
+        "Recall@100": 0.72558,
+        "MRR": 0.39466
+      },
+      "corrected": {
+        "nDCG@10": 0.3162,
+        "Recall@10": 0.39637,
+        "Recall@50": 0.6543,
+        "Recall@100": 0.72558,
+        "MRR": 0.39466
+      }
+    },
+    "leetcode": {
+      "n": 142,
+      "original": {
+        "nDCG@10": 0.27422,
+        "Recall@10": 0.32993,
+        "Recall@50": 0.52793,
+        "Recall@100": 0.60646,
+        "MRR": 0.33872
+      },
+      "corrected": {
+        "nDCG@10": 0.27422,
+        "Recall@10": 0.32993,
+        "Recall@50": 0.52793,
+        "Recall@100": 0.60646,
+        "MRR": 0.33872
+      }
+    },
+    "pony": {
+      "n": 112,
+      "original": {
+        "nDCG@10": 0.15716,
+        "Recall@10": 0.07699,
+        "Recall@50": 0.28067,
+        "Recall@100": 0.44724,
+        "MRR": 0.33198
+      },
+      "corrected": {
+        "nDCG@10": 0.15716,
+        "Recall@10": 0.07699,
+        "Recall@50": 0.28067,
+        "Recall@100": 0.44724,
+        "MRR": 0.33198
+      }
+    },
+    "aops": {
+      "n": 111,
+      "original": {
+        "nDCG@10": 0.10558,
+        "Recall@10": 0.1198,
+        "Recall@50": 0.24603,
+        "Recall@100": 0.3313,
+        "MRR": 0.21329
+      },
+      "corrected": {
+        "nDCG@10": 0.10558,
+        "Recall@10": 0.1198,
+        "Recall@50": 0.24603,
+        "Recall@100": 0.3313,
+        "MRR": 0.21329
+      }
+    },
+    "theoremqa_questions": {
+      "n": 194,
+      "original": {
+        "nDCG@10": 0.33902,
+        "Recall@10": 0.40868,
+        "Recall@50": 0.56506,
+        "Recall@100": 0.61403,
+        "MRR": 0.37513
+      },
+      "corrected": {
+        "nDCG@10": 0.33902,
+        "Recall@10": 0.40868,
+        "Recall@50": 0.56506,
+        "Recall@100": 0.61403,
+        "MRR": 0.37513
+      }
+    },
+    "theoremqa_theorems": {
+      "n": 76,
+      "original": {
+        "nDCG@10": 0.32143,
+        "Recall@10": 0.46021,
+        "Recall@50": 0.72321,
+        "Recall@100": 0.78211,
+        "MRR": 0.32405
+      },
+      "corrected": {
+        "nDCG@10": 0.32143,
+        "Recall@10": 0.46021,
+        "Recall@50": 0.72321,
+        "Recall@100": 0.78211,
+        "MRR": 0.32405
+      }
+    },
+    "_summary": {
+      "original": {
+        "avg12": 33.46,
+        "stackexchange": 40.26,
+        "coding": 21.57,
+        "math": 25.53,
+        "unseen10": 31.17
+      },
+      "corrected": {
+        "avg12": 33.71,
+        "stackexchange": 40.68,
+        "coding": 21.57,
+        "math": 25.53,
+        "unseen10": 31.34
+      }
+    }
+  },
+  "rrf": {
+    "biology": {
+      "n": 103,
+      "original": {
+        "nDCG@10": 0.41023,
+        "Recall@10": 0.46791,
+        "Recall@50": 0.78684,
+        "Recall@100": 0.87109,
+        "MRR": 0.52231
+      },
+      "corrected": {
+        "nDCG@10": 0.41746,
+        "Recall@10": 0.46803,
+        "Recall@50": 0.79049,
+        "Recall@100": 0.87433,
+        "MRR": 0.5325
+      }
+    },
+    "earth_science": {
+      "n": 116,
+      "original": {
+        "nDCG@10": 0.47174,
+        "Recall@10": 0.50918,
+        "Recall@50": 0.73511,
+        "Recall@100": 0.80961,
+        "MRR": 0.61529
+      },
+      "corrected": {
+        "nDCG@10": 0.47806,
+        "Recall@10": 0.51321,
+        "Recall@50": 0.73914,
+        "Recall@100": 0.81363,
+        "MRR": 0.62104
+      }
+    },
+    "economics": {
+      "n": 103,
+      "original": {
+        "nDCG@10": 0.21538,
+        "Recall@10": 0.2398,
+        "Recall@50": 0.51349,
+        "Recall@100": 0.60897,
+        "MRR": 0.26659
+      },
+      "corrected": {
+        "nDCG@10": 0.21538,
+        "Recall@10": 0.2398,
+        "Recall@50": 0.51349,
+        "Recall@100": 0.60897,
+        "MRR": 0.26659
+      }
+    },
+    "psychology": {
+      "n": 101,
+      "original": {
+        "nDCG@10": 0.26001,
+        "Recall@10": 0.34932,
+        "Recall@50": 0.60442,
+        "Recall@100": 0.69397,
+        "MRR": 0.30486
+      },
+      "corrected": {
+        "nDCG@10": 0.26001,
+        "Recall@10": 0.34932,
+        "Recall@50": 0.60442,
+        "Recall@100": 0.69397,
+        "MRR": 0.30486
+      }
+    },
+    "robotics": {
+      "n": 101,
+      "original": {
+        "nDCG@10": 0.23859,
+        "Recall@10": 0.29074,
+        "Recall@50": 0.57964,
+        "Recall@100": 0.66761,
+        "MRR": 0.31378
+      },
+      "corrected": {
+        "nDCG@10": 0.23859,
+        "Recall@10": 0.29074,
+        "Recall@50": 0.57964,
+        "Recall@100": 0.66761,
+        "MRR": 0.31378
+      }
+    },
+    "stackoverflow": {
+      "n": 117,
+      "original": {
+        "nDCG@10": 0.29315,
+        "Recall@10": 0.34367,
+        "Recall@50": 0.63377,
+        "Recall@100": 0.74424,
+        "MRR": 0.37791
+      },
+      "corrected": {
+        "nDCG@10": 0.30122,
+        "Recall@10": 0.34645,
+        "Recall@50": 0.63308,
+        "Recall@100": 0.74372,
+        "MRR": 0.38255
+      }
+    },
+    "sustainable_living": {
+      "n": 108,
+      "original": {
+        "nDCG@10": 0.23738,
+        "Recall@10": 0.31106,
+        "Recall@50": 0.60735,
+        "Recall@100": 0.69664,
+        "MRR": 0.30024
+      },
+      "corrected": {
+        "nDCG@10": 0.23738,
+        "Recall@10": 0.31106,
+        "Recall@50": 0.60735,
+        "Recall@100": 0.69664,
+        "MRR": 0.30024
+      }
+    },
+    "leetcode": {
+      "n": 142,
+      "original": {
+        "nDCG@10": 0.29887,
+        "Recall@10": 0.37453,
+        "Recall@50": 0.4892,
+        "Recall@100": 0.57981,
+        "MRR": 0.36037
+      },
+      "corrected": {
+        "nDCG@10": 0.29887,
+        "Recall@10": 0.37453,
+        "Recall@50": 0.4892,
+        "Recall@100": 0.57981,
+        "MRR": 0.36037
+      }
+    },
+    "pony": {
+      "n": 112,
+      "original": {
+        "nDCG@10": 0.12369,
+        "Recall@10": 0.06046,
+        "Recall@50": 0.2513,
+        "Recall@100": 0.3993,
+        "MRR": 0.2849
+      },
+      "corrected": {
+        "nDCG@10": 0.12369,
+        "Recall@10": 0.06046,
+        "Recall@50": 0.2513,
+        "Recall@100": 0.3993,
+        "MRR": 0.2849
+      }
+    },
+    "aops": {
+      "n": 111,
+      "original": {
+        "nDCG@10": 0.08062,
+        "Recall@10": 0.08639,
+        "Recall@50": 0.23831,
+        "Recall@100": 0.30062,
+        "MRR": 0.17149
+      },
+      "corrected": {
+        "nDCG@10": 0.08062,
+        "Recall@10": 0.08639,
+        "Recall@50": 0.23831,
+        "Recall@100": 0.30062,
+        "MRR": 0.17149
+      }
+    },
+    "theoremqa_questions": {
+      "n": 194,
+      "original": {
+        "nDCG@10": 0.23295,
+        "Recall@10": 0.31332,
+        "Recall@50": 0.52132,
+        "Recall@100": 0.60733,
+        "MRR": 0.25422
+      },
+      "corrected": {
+        "nDCG@10": 0.23295,
+        "Recall@10": 0.31332,
+        "Recall@50": 0.52132,
+        "Recall@100": 0.60733,
+        "MRR": 0.25422
+      }
+    },
+    "theoremqa_theorems": {
+      "n": 76,
+      "original": {
+        "nDCG@10": 0.14178,
+        "Recall@10": 0.20614,
+        "Recall@50": 0.64897,
+        "Recall@100": 0.73058,
+        "MRR": 0.16882
+      },
+      "corrected": {
+        "nDCG@10": 0.14178,
+        "Recall@10": 0.20614,
+        "Recall@50": 0.64897,
+        "Recall@100": 0.73058,
+        "MRR": 0.16882
+      }
+    },
+    "_summary": {
+      "original": {
+        "avg12": 25.04,
+        "stackexchange": 30.38,
+        "coding": 21.13,
+        "math": 15.18,
+        "unseen10": 22.95
+      },
+      "corrected": {
+        "avg12": 25.22,
+        "stackexchange": 30.69,
+        "coding": 21.13,
+        "math": 15.18,
+        "unseen10": 23.1
+      }
+    }
+  },
+  "rrf3": {
+    "biology": {
+      "n": 103,
+      "original": {
+        "nDCG@10": 0.46655,
+        "Recall@10": 0.54953,
+        "Recall@50": 0.83385,
+        "Recall@100": 0.89973,
+        "MRR": 0.55926
+      },
+      "corrected": {
+        "nDCG@10": 0.47415,
+        "Recall@10": 0.54803,
+        "Recall@50": 0.83708,
+        "Recall@100": 0.90297,
+        "MRR": 0.56946
+      }
+    },
+    "earth_science": {
+      "n": 116,
+      "original": {
+        "nDCG@10": 0.51452,
+        "Recall@10": 0.55133,
+        "Recall@50": 0.7657,
+        "Recall@100": 0.82258,
+        "MRR": 0.66
+      },
+      "corrected": {
+        "nDCG@10": 0.52095,
+        "Recall@10": 0.55536,
+        "Recall@50": 0.76972,
+        "Recall@100": 0.8266,
+        "MRR": 0.66574
+      }
+    },
+    "economics": {
+      "n": 103,
+      "original": {
+        "nDCG@10": 0.22963,
+        "Recall@10": 0.26785,
+        "Recall@50": 0.52666,
+        "Recall@100": 0.61167,
+        "MRR": 0.27535
+      },
+      "corrected": {
+        "nDCG@10": 0.22963,
+        "Recall@10": 0.26785,
+        "Recall@50": 0.52666,
+        "Recall@100": 0.61167,
+        "MRR": 0.27535
+      }
+    },
+    "psychology": {
+      "n": 101,
+      "original": {
+        "nDCG@10": 0.27779,
+        "Recall@10": 0.38791,
+        "Recall@50": 0.64182,
+        "Recall@100": 0.73096,
+        "MRR": 0.30742
+      },
+      "corrected": {
+        "nDCG@10": 0.27779,
+        "Recall@10": 0.38791,
+        "Recall@50": 0.64182,
+        "Recall@100": 0.73096,
+        "MRR": 0.30742
+      }
+    },
+    "robotics": {
+      "n": 101,
+      "original": {
+        "nDCG@10": 0.25365,
+        "Recall@10": 0.31442,
+        "Recall@50": 0.61704,
+        "Recall@100": 0.67798,
+        "MRR": 0.32256
+      },
+      "corrected": {
+        "nDCG@10": 0.25365,
+        "Recall@10": 0.31442,
+        "Recall@50": 0.61704,
+        "Recall@100": 0.67798,
+        "MRR": 0.32256
+      }
+    },
+    "stackoverflow": {
+      "n": 117,
+      "original": {
+        "nDCG@10": 0.32521,
+        "Recall@10": 0.39583,
+        "Recall@50": 0.65143,
+        "Recall@100": 0.74039,
+        "MRR": 0.39499
+      },
+      "corrected": {
+        "nDCG@10": 0.33412,
+        "Recall@10": 0.39854,
+        "Recall@50": 0.65089,
+        "Recall@100": 0.74051,
+        "MRR": 0.39794
+      }
+    },
+    "sustainable_living": {
+      "n": 108,
+      "original": {
+        "nDCG@10": 0.25658,
+        "Recall@10": 0.34677,
+        "Recall@50": 0.63959,
+        "Recall@100": 0.71438,
+        "MRR": 0.32759
+      },
+      "corrected": {
+        "nDCG@10": 0.25658,
+        "Recall@10": 0.34677,
+        "Recall@50": 0.63959,
+        "Recall@100": 0.71438,
+        "MRR": 0.32759
+      }
+    },
+    "leetcode": {
+      "n": 142,
+      "original": {
+        "nDCG@10": 0.29587,
+        "Recall@10": 0.36631,
+        "Recall@50": 0.51385,
+        "Recall@100": 0.60117,
+        "MRR": 0.36008
+      },
+      "corrected": {
+        "nDCG@10": 0.29587,
+        "Recall@10": 0.36631,
+        "Recall@50": 0.51385,
+        "Recall@100": 0.60117,
+        "MRR": 0.36008
+      }
+    },
+    "pony": {
+      "n": 112,
+      "original": {
+        "nDCG@10": 0.1414,
+        "Recall@10": 0.07077,
+        "Recall@50": 0.27162,
+        "Recall@100": 0.42778,
+        "MRR": 0.30229
+      },
+      "corrected": {
+        "nDCG@10": 0.1414,
+        "Recall@10": 0.07077,
+        "Recall@50": 0.27162,
+        "Recall@100": 0.42778,
+        "MRR": 0.30229
+      }
+    },
+    "aops": {
+      "n": 111,
+      "original": {
+        "nDCG@10": 0.08488,
+        "Recall@10": 0.08339,
+        "Recall@50": 0.24356,
+        "Recall@100": 0.31671,
+        "MRR": 0.18645
+      },
+      "corrected": {
+        "nDCG@10": 0.08488,
+        "Recall@10": 0.08339,
+        "Recall@50": 0.24356,
+        "Recall@100": 0.31671,
+        "MRR": 0.18645
+      }
+    },
+    "theoremqa_questions": {
+      "n": 194,
+      "original": {
+        "nDCG@10": 0.26774,
+        "Recall@10": 0.35455,
+        "Recall@50": 0.57262,
+        "Recall@100": 0.61978,
+        "MRR": 0.28733
+      },
+      "corrected": {
+        "nDCG@10": 0.26774,
+        "Recall@10": 0.35455,
+        "Recall@50": 0.57262,
+        "Recall@100": 0.61978,
+        "MRR": 0.28733
+      }
+    },
+    "theoremqa_theorems": {
+      "n": 76,
+      "original": {
+        "nDCG@10": 0.18811,
+        "Recall@10": 0.32018,
+        "Recall@50": 0.69471,
+        "Recall@100": 0.76018,
+        "MRR": 0.19513
+      },
+      "corrected": {
+        "nDCG@10": 0.18811,
+        "Recall@10": 0.32018,
+        "Recall@50": 0.69471,
+        "Recall@100": 0.76018,
+        "MRR": 0.19513
+      }
+    },
+    "_summary": {
+      "original": {
+        "avg12": 27.52,
+        "stackexchange": 33.2,
+        "coding": 21.86,
+        "math": 18.02,
+        "unseen10": 25.4
+      },
+      "corrected": {
+        "avg12": 27.71,
+        "stackexchange": 33.53,
+        "coding": 21.86,
+        "math": 18.02,
+        "unseen10": 25.55
+      }
+    }
+  },
+  "rerank_haiku_concat_hint": {
+    "biology": {
+      "n": 103,
+      "original": {
+        "nDCG@10": 0.62797,
+        "Recall@10": 0.72324,
+        "Recall@50": 0.84407,
+        "Recall@100": 0.9089,
+        "MRR": 0.7049
+      },
+      "corrected": {
+        "nDCG@10": 0.64133,
+        "Recall@10": 0.72488,
+        "Recall@50": 0.8473,
+        "Recall@100": 0.91214,
+        "MRR": 0.71946
+      }
+    },
+    "earth_science": {
+      "n": 116,
+      "original": {
+        "nDCG@10": 0.59324,
+        "Recall@10": 0.65079,
+        "Recall@50": 0.78348,
+        "Recall@100": 0.8399,
+        "MRR": 0.71983
+      },
+      "corrected": {
+        "nDCG@10": 0.59915,
+        "Recall@10": 0.65482,
+        "Recall@50": 0.78751,
+        "Recall@100": 0.84277,
+        "MRR": 0.72414
+      }
+    },
+    "economics": {
+      "n": 103,
+      "original": {
+        "nDCG@10": 0.34749,
+        "Recall@10": 0.40116,
+        "Recall@50": 0.54938,
+        "Recall@100": 0.62831,
+        "MRR": 0.38598
+      },
+      "corrected": {
+        "nDCG@10": 0.34749,
+        "Recall@10": 0.40116,
+        "Recall@50": 0.54938,
+        "Recall@100": 0.62831,
+        "MRR": 0.38598
+      }
+    },
+    "psychology": {
+      "n": 101,
+      "original": {
+        "nDCG@10": 0.42539,
+        "Recall@10": 0.50535,
+        "Recall@50": 0.66276,
+        "Recall@100": 0.73278,
+        "MRR": 0.47875
+      },
+      "corrected": {
+        "nDCG@10": 0.42539,
+        "Recall@10": 0.50535,
+        "Recall@50": 0.66276,
+        "Recall@100": 0.73278,
+        "MRR": 0.47875
+      }
+    },
+    "robotics": {
+      "n": 101,
+      "original": {
+        "nDCG@10": 0.35233,
+        "Recall@10": 0.42148,
+        "Recall@50": 0.59848,
+        "Recall@100": 0.68536,
+        "MRR": 0.41725
+      },
+      "corrected": {
+        "nDCG@10": 0.35233,
+        "Recall@10": 0.42148,
+        "Recall@50": 0.59848,
+        "Recall@100": 0.68536,
+        "MRR": 0.41725
+      }
+    },
+    "stackoverflow": {
+      "n": 117,
+      "original": {
+        "nDCG@10": 0.40508,
+        "Recall@10": 0.51405,
+        "Recall@50": 0.65779,
+        "Recall@100": 0.75405,
+        "MRR": 0.465
+      },
+      "corrected": {
+        "nDCG@10": 0.41841,
+        "Recall@10": 0.51783,
+        "Recall@50": 0.65724,
+        "Recall@100": 0.75417,
+        "MRR": 0.4764
+      }
+    },
+    "sustainable_living": {
+      "n": 108,
+      "original": {
+        "nDCG@10": 0.399,
+        "Recall@10": 0.47267,
+        "Recall@50": 0.6543,
+        "Recall@100": 0.72558,
+        "MRR": 0.48676
+      },
+      "corrected": {
+        "nDCG@10": 0.399,
+        "Recall@10": 0.47267,
+        "Recall@50": 0.6543,
+        "Recall@100": 0.72558,
+        "MRR": 0.48676
+      }
+    },
+    "leetcode": {
+      "n": 142,
+      "original": {
+        "nDCG@10": 0.34548,
+        "Recall@10": 0.43204,
+        "Recall@50": 0.52793,
+        "Recall@100": 0.60646,
+        "MRR": 0.41023
+      },
+      "corrected": {
+        "nDCG@10": 0.34548,
+        "Recall@10": 0.43204,
+        "Recall@50": 0.52793,
+        "Recall@100": 0.60646,
+        "MRR": 0.41023
+      }
+    },
+    "pony": {
+      "n": 112,
+      "original": {
+        "nDCG@10": 0.23262,
+        "Recall@10": 0.10827,
+        "Recall@50": 0.28067,
+        "Recall@100": 0.44724,
+        "MRR": 0.48325
+      },
+      "corrected": {
+        "nDCG@10": 0.23262,
+        "Recall@10": 0.10827,
+        "Recall@50": 0.28067,
+        "Recall@100": 0.44724,
+        "MRR": 0.48325
+      }
+    },
+    "aops": {
+      "n": 111,
+      "original": {
+        "nDCG@10": 0.13387,
+        "Recall@10": 0.16055,
+        "Recall@50": 0.24603,
+        "Recall@100": 0.3313,
+        "MRR": 0.2409
+      },
+      "corrected": {
+        "nDCG@10": 0.13387,
+        "Recall@10": 0.16055,
+        "Recall@50": 0.24603,
+        "Recall@100": 0.3313,
+        "MRR": 0.2409
+      }
+    },
+    "theoremqa_questions": {
+      "n": 194,
+      "original": {
+        "nDCG@10": 0.41093,
+        "Recall@10": 0.52685,
+        "Recall@50": 0.56506,
+        "Recall@100": 0.61403,
+        "MRR": 0.42809
+      },
+      "corrected": {
+        "nDCG@10": 0.41093,
+        "Recall@10": 0.52685,
+        "Recall@50": 0.56506,
+        "Recall@100": 0.61403,
+        "MRR": 0.42809
+      }
+    },
+    "theoremqa_theorems": {
+      "n": 76,
+      "original": {
+        "nDCG@10": 0.4624,
+        "Recall@10": 0.62625,
+        "Recall@50": 0.72321,
+        "Recall@100": 0.78211,
+        "MRR": 0.46253
+      },
+      "corrected": {
+        "nDCG@10": 0.4624,
+        "Recall@10": 0.62625,
+        "Recall@50": 0.72321,
+        "Recall@100": 0.78211,
+        "MRR": 0.46253
+      }
+    },
+    "_summary": {
+      "original": {
+        "avg12": 39.47,
+        "stackexchange": 45.01,
+        "coding": 28.91,
+        "math": 33.57,
+        "unseen10": 37.62
+      },
+      "corrected": {
+        "avg12": 39.74,
+        "stackexchange": 45.47,
+        "coding": 28.91,
+        "math": 33.57,
+        "unseen10": 37.82
+      }
+    }
+  }
+}

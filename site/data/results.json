@@ -1,0 +1,365 @@
+{
+ "generated_from": [
+  "results/full.json",
+  "results/bootstrap.json",
+  "results/leaderboard_snapshot.json",
+  "results/usage.json"
+ ],
+ "domains": [
+  "Bio",
+  "Earth",
+  "Econ",
+  "Psy",
+  "Rob",
+  "Stack",
+  "Sus",
+  "Leet",
+  "Pony",
+  "AoPS",
+  "TheoQ",
+  "TheoT"
+ ],
+ "systems": [
+  {
+   "key": "bm25_original",
+   "label": "BM25, original query (official baseline)",
+   "main": false,
+   "domains": [
+    18.9,
+    27.2,
+    14.9,
+    12.5,
+    13.6,
+    18.4,
+    15.0,
+    24.4,
+    7.9,
+    6.2,
+    10.4,
+    4.9
+   ],
+   "avg12": 14.51,
+   "stackexchange": 17.21,
+   "coding": 16.11,
+   "math": 7.15,
+   "unseen10": 13.09,
+   "recall50": 31.6
+  },
+  {
+   "key": "bm25_claude3opus",
+   "label": "BM25, official Claude-3-Opus reasoning query (2024)",
+   "main": false,
+   "domains": [
+    54.2,
+    52.1,
+    23.5,
+    38.4,
+    22.5,
+    24.1,
+    26.0,
+    20.0,
+    19.6,
+    4.1,
+    19.0,
+    18.1
+   ],
+   "avg12": 26.8,
+   "stackexchange": 34.39,
+   "coding": 19.83,
+   "math": 13.72,
+   "unseen10": 24.73,
+   "recall50": 46.8
+  },
+  {
+   "key": "bm25_haiku_reason",
+   "label": "BM25, Haiku 5.5 search text alone",
+   "main": false,
+   "domains": [
+    61.3,
+    58.7,
+    28.3,
+    37.9,
+    31.4,
+    38.1,
+    31.1,
+    22.2,
+    13.4,
+    8.2,
+    34.8,
+    38.8
+   ],
+   "avg12": 33.68,
+   "stackexchange": 40.97,
+   "coding": 17.8,
+   "math": 27.27,
+   "unseen10": 32.06,
+   "recall50": 58.2
+  },
+  {
+   "key": "bm25_haiku_concat",
+   "label": "BM25, original query + Haiku 5.5 search text",
+   "main": false,
+   "domains": [
+    62.4,
+    60.4,
+    27.5,
+    37.3,
+    26.8,
+    35.8,
+    31.6,
+    27.4,
+    15.7,
+    10.6,
+    33.9,
+    32.1
+   ],
+   "avg12": 33.46,
+   "stackexchange": 40.26,
+   "coding": 21.57,
+   "math": 25.53,
+   "unseen10": 31.17,
+   "recall50": 59.1
+  },
+  {
+   "key": "rrf",
+   "label": "RRF(original, Haiku search text)",
+   "main": false,
+   "domains": [
+    41.0,
+    47.2,
+    21.5,
+    26.0,
+    23.9,
+    29.3,
+    23.7,
+    29.9,
+    12.4,
+    8.1,
+    23.3,
+    14.2
+   ],
+   "avg12": 25.04,
+   "stackexchange": 30.38,
+   "coding": 21.13,
+   "math": 15.18,
+   "unseen10": 22.95,
+   "recall50": 55.1
+  },
+  {
+   "key": "rrf3",
+   "label": "RRF(original, Haiku search text, concatenated query)",
+   "main": false,
+   "domains": [
+    46.7,
+    51.5,
+    23.0,
+    27.8,
+    25.4,
+    32.5,
+    25.7,
+    29.6,
+    14.1,
+    8.5,
+    26.8,
+    18.8
+   ],
+   "avg12": 27.52,
+   "stackexchange": 33.2,
+   "coding": 21.86,
+   "math": 18.02,
+   "unseen10": 25.4,
+   "recall50": 58.1
+  },
+  {
+   "key": "rerank_haiku_concat_hint",
+   "label": "+ Haiku 5.5 listwise reranker, top 50 (submitted system)",
+   "main": true,
+   "domains": [
+    62.8,
+    59.3,
+    34.7,
+    42.5,
+    35.2,
+    40.5,
+    39.9,
+    34.5,
+    23.3,
+    13.4,
+    41.1,
+    46.2
+   ],
+   "avg12": 39.47,
+   "stackexchange": 45.01,
+   "coding": 28.91,
+   "math": 33.57,
+   "unseen10": 37.62,
+   "recall50": 59.1
+  }
+ ],
+ "facts": {
+  "avg12": "39.5",
+  "avg12_2": "39.47",
+  "ci_lo": "37.7",
+  "ci_hi": "41.2",
+  "boot_mean": "39.46",
+  "bm25": "14.5",
+  "c3o": "26.8",
+  "concat": "33.5",
+  "unseen10": "37.6",
+  "corrected": "39.7",
+  "recall50": "59.1",
+  "aops_r50": "24.6",
+  "aops_ndcg": "13.4",
+  "theot_bm25": "4.9",
+  "theot_main": "46.2",
+  "n_queries": "1,384",
+  "rank": "12",
+  "rank_ord": "12th",
+  "total_entries": "113",
+  "above_name": "MRE-T1 (Forward AI Labs)",
+  "above_score": "39.6",
+  "above_rank": "11",
+  "below_name": "RaDeR with Qwen reranking (UMass Amherst CIIR)",
+  "below_score": "39.2",
+  "ci_rank_lo": "9",
+  "ci_rank_hi": "16",
+  "xrr2": "40.3",
+  "xrr2_rank": "10",
+  "c3o_rank": "27",
+  "board_date": "2026-12-13",
+  "gain_c3o": "12.7",
+  "frozen_calls": "1,668",
+  "frozen_usd": "10.27",
+  "usd_per_query": "0.0074",
+  "total_calls": "1,954",
+  "total_usd": "17.11"
+ },
+ "deltas": [
+  {
+   "label": "Reasoned query (BM25 with original + Haiku text vs BM25 alone)",
+   "delta": 18.95,
+   "lo": 17.52,
+   "hi": 20.44
+  },
+  {
+   "label": "Reranker on top of the reasoned query",
+   "delta": 6.0,
+   "lo": 5.26,
+   "hi": 6.76
+  },
+  {
+   "label": "Full system vs BM25 with the official Claude-3-Opus queries",
+   "delta": 12.67,
+   "lo": 11.08,
+   "hi": 14.28
+  }
+ ],
+ "leaderboard": [
+  {
+   "label": "GRAIL",
+   "score": 69.4,
+   "rank": 1
+  },
+  {
+   "label": "Mira-Reasoning-Retrieval (Forward AI Labs)",
+   "score": 66.9,
+   "rank": 2
+  },
+  {
+   "label": "INF-X-Retriever (INF)",
+   "score": 63.4,
+   "rank": 3
+  },
+  {
+   "label": "RakanEmbed4B (RakanLabs)",
+   "score": 52.4,
+   "rank": 4
+  },
+  {
+   "label": "NeMo Retriever's Agentic Retrieval (NVIDIA)",
+   "score": 50.9,
+   "rank": 5
+  },
+  {
+   "label": "DIVER-v3-GroupRank (Ant Group & Sun Yat-sen University)",
+   "score": 46.8,
+   "rank": 6
+  },
+  {
+   "label": "BGE-Reasoner-0928 (USTC & BUPT & BAAI)",
+   "score": 46.4,
+   "rank": 7
+  },
+  {
+   "label": "Lattice Hierarchical Retrieval (UT Austin & UCLA & Google)",
+   "score": 42.1,
+   "rank": 8
+  },
+  {
+   "label": "ReasonRank (rerank RaDer) (RUC & Baidu & CMU)",
+   "score": 40.8,
+   "rank": 9
+  },
+  {
+   "label": "XRR2 (Jataware)",
+   "score": 40.3,
+   "rank": 10
+  },
+  {
+   "label": "MRE-T1 (Forward AI Labs)",
+   "score": 39.6,
+   "rank": 11
+  },
+  {
+   "label": "This repo: BM25 + Haiku 5.5 query + Haiku 5.5 reranker (not submitted)",
+   "score": 39.47,
+   "rank": null,
+   "ours": true
+  },
+  {
+   "label": "RaDeR with Qwen reranking (UMass Amherst CIIR)",
+   "score": 39.2,
+   "rank": 12
+  },
+  {
+   "label": "ReasonIR with Rank-R1 (CSIRO, Waterloo, UQ)",
+   "score": 38.8,
+   "rank": 13
+  },
+  {
+   "label": "ReasonIR with TongSearch Reasoner 7B reasoning and reranker (BIGAI)",
+   "score": 38.3,
+   "rank": 14
+  },
+  {
+   "label": "BGE-Reasoner-Embed-0928 (USTC & BUPT & BAAI)",
+   "score": 38.1,
+   "rank": 15
+  },
+  {
+   "label": "BM25 with GPT4 reasoning and Qwen QWQ reranking (NomicAI)",
+   "score": 37.8,
+   "rank": 16
+  },
+  {
+   "label": "ReasonIR with reranker (Meta, University of Washington, etc.)",
+   "score": 36.9,
+   "rank": 17
+  },
+  {
+   "label": "JudgeRank",
+   "score": 35.8,
+   "rank": 18
+  },
+  {
+   "label": "BM25 with Claude-3-Opus reasoning (Microsoft)",
+   "score": 26.8,
+   "rank": 27
+  },
+  {
+   "label": "BM25 (Microsoft)",
+   "score": 14.5,
+   "rank": 107
+  }
+ ]
+}

@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BRIGHT retrieval with BM25 and Claude · results</title>
+<meta name="description" content="BM25 plus Claude Haiku on BRIGHT, the reasoning-intensive retrieval benchmark: reasoned queries and a listwise reranker, scored with the official BRIGHT code.">
+<meta name="color-scheme" content="light dark">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 16 16%22%3E%3Crect width=%2216%22 height=%2216%22 rx=%223%22 fill=%22%23257de0%22/%3E%3C/svg%3E">
+</head>
+<body>
+<main>
+  <header>
+    <p class="eyebrow">Reasoning-intensive retrieval · official scorer</p>
+    <h1>BM25 + Claude on BRIGHT</h1>
+    <p class="lede">On BRIGHT the relevant document often shares almost no words with the question. A cheap Claude model
+      rewrites each query into the vocabulary of the answer, BM25 searches with it, and the same model reranks the top 50.
+      No training, no vectors, a laptop CPU.</p>
+    <p class="headline"><b><span data-k="avg12"></span> average nDCG@10</b> on the 12 short-document domains
+      (95% interval <span data-k="ci_lo"></span> to <span data-k="ci_hi"></span>), against
+      <span data-k="bm25"></span> for plain BM25 and <span data-k="c3o"></span> for BM25 with the official
+      Claude-3-Opus reasoning queries. On the public leaderboard that would be
+      <b><span data-k="rank_ord"></span> of <span data-k="total_entries"></span></b> (not submitted).</p>
+    <div class="kpis" id="kpis"></div>
+    <p class="links"><a href="https://github.com/AlessandroTrimarco/bright-retrieval">Code and data on GitHub</a>
+      · <a href="https://brightbenchmark.github.io/">BRIGHT leaderboard</a>
+      · <a href="https://huggingface.co/datasets/xlangai/BRIGHT">BRIGHT dataset</a></p>
+    <noscript><p class="note">This page reads its numbers from <a href="data/results.json">data/results.json</a>; turn on JavaScript to see the tables, or read the README on GitHub.</p></noscript>
+  </header>
+
+  <section>
+    <h2>Where it would sit on the leaderboard</h2>
+    <p class="note">Average nDCG@10 (%) over the 12 short-document domains. Rows copied from the
+      <a href="https://brightbenchmark.github.io/">public leaderboard</a> on <span data-k="board_date"></span>
+      (ranks 1 to 18 and two 2024 baselines). This system is <b>not submitted</b>. Its 95% interval spans the entries ranked
+      <span data-k="ci_rank_lo"></span> to <span data-k="ci_rank_hi"></span>, so the honest reading is "somewhere in that range".</p>
+    <div class="card"><div class="bars" id="board" role="list"></div></div>
+  </section>
+
+  <section>
+    <h2>Results by system</h2>
+    <p class="note">nDCG@10 (%) per domain, <span data-k="n_queries"></span> queries, scored with BRIGHT's own code
+      (pytrec_eval, <code>ndcg_cut_10</code>, excluded ids removed). "Avg" is the plain mean over the 12 domains, which is what
+      the leaderboard ranks by. Original labels, as the leaderboard was scored. The last row is the submitted system; the rows above
+      are its ablations on all queries.</p>
+    <p class="note small swipe">Swipe the table sideways to see every domain.</p>
+    <div class="card scroll"><table id="systems"></table></div>
+    <p class="note small">The two RRF rows are first-stage alternatives that fuse separate BM25 runs (k=60) instead of searching with one
+      concatenated query. Fusing never beat the concatenated query (<span data-k="concat"></span>), so neither is used.</p>
+    <div class="card scroll"><table id="groups"></table></div>
+  </section>
+
+  <section>
+    <h2>What each piece adds</h2>
+    <p class="note">Differences in average nDCG@10 points, with 95% paired-bootstrap intervals over queries (2,000 resamples).</p>
+    <div class="card"><div class="bars deltas" id="deltas" role="list"></div></div>
+  </section>
+
+  <section>
+    <h2>Method</h2>
+    <ol class="flow">
+      <li><b>Reproduce the baselines first.</b> Official BM25 (pyserini's Lucene analyzer, gensim <code>LuceneBM25Model</code>, k1=0.9, b=0.4)
+        gives <span data-k="bm25"></span> and <span data-k="c3o"></span> with the shipped Claude-3-Opus queries, the same as the leaderboard.</li>
+      <li><b>Reasoned query.</b> Claude Haiku 5.5 reads five queries per call and, for each, names what it hinges on (concept, theorem,
+        API, fact) and writes a 250 to 400 word passage in the vocabulary of the answering document.</li>
+      <li><b>BM25 with the original query plus that passage.</b> Concatenation beat rank fusion of separate runs in the pilot.</li>
+      <li><b>Listwise reranker.</b> Haiku sees the query, the passage marked "may be wrong", and the top 50 candidates cut to about
+        300 tokens each, and grades every candidate 0 to 3 in one call.</li>
+      <li><b>Fusion.</b> The graded order and the BM25 order are merged with reciprocal-rank fusion (k=10), ties broken by BM25 rank.</li>
+      <li><b>Freeze, then run once.</b> The configuration was chosen on a 150-query pilot (biology and LeetCode) and frozen before the
+        other ten domains were run.</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>Limits</h2>
+    <ul class="limits">
+      <li><b>Two domains were seen in the pilot.</b> On the ten domains never looked at before the frozen run the average is
+        <b><span data-k="unseen10"></span></b>, against <span data-k="avg12"></span> for all 12.</li>
+      <li><b>Possible memorisation.</b> BRIGHT (2024) is built from public sources, so the Claude 5.5 models may have seen queries or gold
+        documents. The largest gains are in math and code (TheoremQA theorems <span data-k="theot_bm25"></span> to
+        <span data-k="theot_main"></span>); this setup cannot separate the two effects.</li>
+      <li><b>One run, one seed.</b> LLM outputs vary between runs; the intervals cover query sampling, not model variance.</li>
+      <li><b>The first stage is the ceiling.</b> The reranker only reorders the BM25 top 50, whose Recall@50 averages
+        <span data-k="recall50"></span>%. AoPS stays at <span data-k="aops_ndcg"></span> nDCG@10 with <span data-k="aops_r50"></span>% Recall@50.</li>
+      <li><b>Label versions.</b> Scores use the original labels the leaderboard was scored on. With the November 2026 corrected labels
+        the same system scores <span data-k="corrected"></span>.</li>
+      <li><b>Not new.</b> <a href="https://github.com/jataware/XRR2">XRR2</a> (rank <span data-k="xrr2_rank"></span>,
+        <span data-k="xrr2"></span>) is the same no-training recipe with GPT-4o and Gemini 2.5 Flash. This repo measures it with a cheap
+        current Claude model and ablates every piece.</li>
+      <li><b>Not submitted.</b> The top-100 run per query is ready in <code>results/submission/</code>.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Cost</h2>
+    <p class="note">The frozen system made <span data-k="frozen_calls"></span> Claude calls for all <span data-k="n_queries"></span>
+      queries: USD <span data-k="frozen_usd"></span> at list price, about USD <span data-k="usd_per_query"></span> per query.
+      The whole project, pilot ablations included, made <span data-k="total_calls"></span> calls (USD <span data-k="total_usd"></span>
+      at list price). The runs used a Claude subscription through <code>claude -p</code>, so the list price is what the same tokens would
+      cost on the API. Every call is logged in <code>results/llm_calls.jsonl</code>.</p>
+  </section>
+
+  <section>
+    <h2>Reproduce</h2>
+    <p class="note">The Claude outputs behind every number are committed in <code>cache/</code>, so the tables rebuild with no model calls.
+      Needs Python 3.11 and Java 11+.</p>
+<pre><code>pip install -r requirements.txt
+pip install pyserini==0.21.0 --no-deps
+python -m brightr.data                # BRIGHT at a pinned Hub revision, SHA-256 checked
+python -m brightr.pipeline baselines  # official BM25 baselines
+python -m brightr.pipeline full       # fills gaps only; with cache/ present, BM25 on CPU
+python -m brightr.report              # results/*.json
+python -m brightr.bootstrap           # confidence intervals
+python -m brightr.site                # this page's data
+python -m pytest -q</code></pre>
+  </section>
+
+  <footer>
+    Data: <a href="https://huggingface.co/datasets/xlangai/BRIGHT">BRIGHT</a> (Su et al., 2024, CC BY 4.0), downloaded, not redistributed.
+    Scorer copied from the <a href="https://github.com/xlang-ai/BRIGHT">BRIGHT code</a> (CC BY 4.0). Code in this repo: MIT.
+    Every number on this page is read from <a href="data/results.json">data/results.json</a>, generated from <code>results/</code>.
+  </footer>
+</main>
+<div id="tip" role="tooltip"></div>
+<script src="app.js"></script>
+</body>
+</html>
