@@ -38,11 +38,11 @@
     10.4,
     4.9
    ],
-   "avg12": 14.51,
-   "stackexchange": 17.21,
-   "coding": 16.11,
-   "math": 7.15,
-   "unseen10": 13.09,
+   "avg12": 14.5123,
+   "stackexchange": 17.2113,
+   "coding": 16.115,
+   "math": 7.1463,
+   "unseen10": 13.0888,
    "recall50": 31.6
   },
   {
@@ -63,11 +63,11 @@
     19.0,
     18.1
    ],
-   "avg12": 26.8,
-   "stackexchange": 34.39,
-   "coding": 19.83,
-   "math": 13.72,
-   "unseen10": 24.73,
+   "avg12": 26.7965,
+   "stackexchange": 34.3931,
+   "coding": 19.826,
+   "math": 13.718,
+   "unseen10": 24.7326,
    "recall50": 46.8
   },
   {
@@ -88,11 +88,11 @@
     34.8,
     38.8
    ],
-   "avg12": 33.68,
-   "stackexchange": 40.97,
-   "coding": 17.8,
-   "math": 27.27,
-   "unseen10": 32.06,
+   "avg12": 33.6803,
+   "stackexchange": 40.9657,
+   "coding": 17.7995,
+   "math": 27.2683,
+   "unseen10": 32.0617,
    "recall50": 58.2
   },
   {
@@ -113,11 +113,11 @@
     33.9,
     32.1
    ],
-   "avg12": 33.46,
-   "stackexchange": 40.26,
-   "coding": 21.57,
-   "math": 25.53,
-   "unseen10": 31.17,
+   "avg12": 33.4607,
+   "stackexchange": 40.2553,
+   "coding": 21.569,
+   "math": 25.5343,
+   "unseen10": 31.168,
    "recall50": 59.1
   },
   {
@@ -138,11 +138,11 @@
     23.3,
     14.2
    ],
-   "avg12": 25.04,
-   "stackexchange": 30.38,
-   "coding": 21.13,
-   "math": 15.18,
-   "unseen10": 22.95,
+   "avg12": 25.0366,
+   "stackexchange": 30.3783,
+   "coding": 21.128,
+   "math": 15.1783,
+   "unseen10": 22.9529,
    "recall50": 55.1
   },
   {
@@ -163,11 +163,11 @@
     26.8,
     18.8
    ],
-   "avg12": 27.52,
-   "stackexchange": 33.2,
-   "coding": 21.86,
-   "math": 18.02,
-   "unseen10": 25.4,
+   "avg12": 27.5161,
+   "stackexchange": 33.199,
+   "coding": 21.8635,
+   "math": 18.0243,
+   "unseen10": 25.3951,
    "recall50": 58.1
   },
   {
@@ -188,11 +188,11 @@
     41.1,
     46.2
    ],
-   "avg12": 39.47,
-   "stackexchange": 45.01,
-   "coding": 28.91,
-   "math": 33.57,
-   "unseen10": 37.62,
+   "avg12": 39.465,
+   "stackexchange": 45.0071,
+   "coding": 28.905,
+   "math": 33.5733,
+   "unseen10": 37.6235,
    "recall50": 59.1
   }
  ],
@@ -221,8 +221,10 @@
   "above_rank": "11",
   "below_name": "RaDeR with Qwen reranking (UMass Amherst CIIR)",
   "below_score": "39.2",
-  "ci_rank_lo": "9",
-  "ci_rank_hi": "16",
+  "ci_entries_lo": "9",
+  "ci_entries_hi": "16",
+  "ci_place_lo": "9th",
+  "ci_place_hi": "17th",
   "xrr2": "40.3",
   "xrr2_rank": "10",
   "c3o_rank": "27",
@@ -312,7 +314,7 @@
   },
   {
    "label": "This repo: BM25 + Haiku 5.5 query + Haiku 5.5 reranker (not submitted)",
-   "score": 39.47,
+   "score": 39.465,
    "rank": null,
    "ours": true
   },

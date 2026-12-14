@@ -65,6 +65,9 @@ def build() -> dict:
     above = [e for e in entries if e["score"] > ours][-1]
     below = [e for e in entries if e["score"] < ours][0]
     in_ci = [e["rank"] for e in entries if lo <= e["score"] <= hi]
+    # Placement at each end of the interval: 1 + the number of entries scoring above that bound.
+    place_at_hi = 1 + sum(1 for e in entries if e["score"] > hi)
+    place_at_lo = 1 + sum(1 for e in entries if e["score"] > lo)
     c3o = next(e for e in entries if "Claude-3-Opus" in e["system"])
     xrr2 = next(e for e in entries if e["system"].startswith("XRR2"))
     # Neighbourhood for the chart: ranks 1-18 of the snapshot plus this system, plus the two 2024 baselines.
@@ -100,7 +103,8 @@ def build() -> dict:
         "n_queries": f"{n_queries:,}", "rank": str(rank), "rank_ord": ordinal(rank), "total_entries": str(total_entries),
         "above_name": above["system"], "above_score": f"{above['score']:.1f}", "above_rank": str(above["rank"]),
         "below_name": below["system"], "below_score": f"{below['score']:.1f}",
-        "ci_rank_lo": str(min(in_ci)), "ci_rank_hi": str(max(in_ci)),
+        "ci_entries_lo": str(min(in_ci)), "ci_entries_hi": str(max(in_ci)),
+        "ci_place_lo": ordinal(place_at_hi), "ci_place_hi": ordinal(place_at_lo),
         "xrr2": f"{xrr2['score']:.1f}", "xrr2_rank": str(xrr2["rank"]),
         "c3o_rank": str(c3o["rank"]), "board_date": board["retrieved"],
         "gain_c3o": f"{boot[MAIN + ' - bm25_claude3opus']['delta_points']:.1f}",

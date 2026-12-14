@@ -1,0 +1,159 @@
+{
+ "note": "Wall-clock seconds on an i5 laptop CPU. index_s is the time to build the BM25 index of one domain; *_ms_per_query is the mean time per query for that query kind. Copied from the run logs by brightr/timing.py.",
+ "n_documents": {
+  "aops": 188002,
+  "biology": 57359,
+  "earth_science": 121249,
+  "economics": 50220,
+  "leetcode": 413932,
+  "pony": 7894,
+  "psychology": 52835,
+  "robotics": 61961,
+  "stackoverflow": 107081,
+  "sustainable_living": 60792,
+  "theoremqa_questions": 188002,
+  "theoremqa_theorems": 23839
+ },
+ "runs": {
+  "baselines": {
+   "what": "official BM25 baselines: original and Claude-3-Opus queries",
+   "domains": {
+    "biology": {
+     "index_s": 11.4,
+     "original_ms_per_query": 11.5,
+     "claude3opus_ms_per_query": 16.8
+    },
+    "earth_science": {
+     "index_s": 18.6,
+     "original_ms_per_query": 17.4,
+     "claude3opus_ms_per_query": 28.4
+    },
+    "economics": {
+     "index_s": 7.1,
+     "original_ms_per_query": 9.4,
+     "claude3opus_ms_per_query": 12.3
+    },
+    "psychology": {
+     "index_s": 7.5,
+     "original_ms_per_query": 9.9,
+     "claude3opus_ms_per_query": 14.8
+    },
+    "robotics": {
+     "index_s": 10.4,
+     "original_ms_per_query": 16.1,
+     "claude3opus_ms_per_query": 18.6
+    },
+    "stackoverflow": {
+     "index_s": 50.1,
+     "original_ms_per_query": 34.5,
+     "claude3opus_ms_per_query": 40.4
+    },
+    "sustainable_living": {
+     "index_s": 17.4,
+     "original_ms_per_query": 20.4,
+     "claude3opus_ms_per_query": 23.3
+    },
+    "leetcode": {
+     "index_s": 265.4,
+     "original_ms_per_query": 375.5,
+     "claude3opus_ms_per_query": 335.5
+    },
+    "pony": {
+     "index_s": 1.7,
+     "original_ms_per_query": 7.0,
+     "claude3opus_ms_per_query": 7.5
+    },
+    "aops": {
+     "index_s": 75.5,
+     "original_ms_per_query": 78.1,
+     "claude3opus_ms_per_query": 114.0
+    },
+    "theoremqa_questions": {
+     "index_s": 69.0,
+     "original_ms_per_query": 66.3,
+     "claude3opus_ms_per_query": 103.1
+    },
+    "theoremqa_theorems": {
+     "index_s": 10.0,
+     "original_ms_per_query": 9.8,
+     "claude3opus_ms_per_query": 12.1
+    }
+   }
+  },
+  "full": {
+   "what": "full run: Haiku search text alone and original + Haiku text; the machine was shared with other work during this run",
+   "domains": {
+    "economics": {
+     "index_s": 28.7,
+     "haiku_reason_ms_per_query": 24.0,
+     "haiku_concat_ms_per_query": 26.8
+    },
+    "psychology": {
+     "index_s": 28.7,
+     "haiku_reason_ms_per_query": 29.4,
+     "haiku_concat_ms_per_query": 42.6
+    },
+    "robotics": {
+     "index_s": 14.8,
+     "haiku_reason_ms_per_query": 17.0,
+     "haiku_concat_ms_per_query": 18.5
+    },
+    "stackoverflow": {
+     "index_s": 99.4,
+     "haiku_reason_ms_per_query": 60.9,
+     "haiku_concat_ms_per_query": 62.6
+    },
+    "sustainable_living": {
+     "index_s": 23.8,
+     "haiku_reason_ms_per_query": 28.1,
+     "haiku_concat_ms_per_query": 29.9
+    },
+    "earth_science": {
+     "index_s": 77.0,
+     "haiku_reason_ms_per_query": 72.4,
+     "haiku_concat_ms_per_query": 71.7
+    },
+    "pony": {
+     "index_s": 3.2,
+     "haiku_reason_ms_per_query": 14.9,
+     "haiku_concat_ms_per_query": 15.5
+    },
+    "theoremqa_theorems": {
+     "index_s": 38.6,
+     "haiku_reason_ms_per_query": 22.9,
+     "haiku_concat_ms_per_query": 22.4
+    },
+    "aops": {
+     "index_s": 137.2,
+     "haiku_reason_ms_per_query": 110.7,
+     "haiku_concat_ms_per_query": 116.3
+    },
+    "theoremqa_questions": {
+     "index_s": 111.0,
+     "haiku_reason_ms_per_query": 105.0,
+     "haiku_concat_ms_per_query": 112.7
+    },
+    "biology": {
+     "index_s": 73.4,
+     "haiku_reason_ms_per_query": 61.2,
+     "haiku_concat_ms_per_query": 68.0
+    },
+    "leetcode": {
+     "index_s": 1058.6,
+     "haiku_reason_ms_per_query": 724.6,
+     "haiku_concat_ms_per_query": 853.3
+    }
+   }
+  },
+  "pilot_leetcode_reasoners": {
+   "what": "pilot: LeetCode with Sonnet and Opus query writers",
+   "domains": {
+    "leetcode": {
+     "index_s": 290.1,
+     "sonnet_concat_ms_per_query": 248.8,
+     "opus_concat_ms_per_query": 257.5
+    }
+   }
+  }
+ }
+}

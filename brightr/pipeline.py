@@ -108,8 +108,9 @@ def report() -> dict:
             for group, ds in (("avg12", DOMAINS), ("stackexchange", STACKEXCHANGE), ("coding", CODING), ("math", MATH),
                               ("unseen10", unseen)):
                 if all(d in ok for d in ds):
+                    # Four decimals, so that rounding to one decimal for display rounds only once.
                     per.setdefault("_summary", {}).setdefault(labels, {})[group] = round(
-                        100 * sum(per[d][labels]["nDCG@10"] for d in ds) / len(ds), 2)
+                        100 * sum(per[d][labels]["nDCG@10"] for d in ds) / len(ds), 4)
     return table
 
 

@@ -60,8 +60,9 @@ def usage() -> dict:
 
 def public_call_log(text: str) -> str:
     """Published copy of the call log. The error text of rejected attempts embeds Claude Code's JSON reply, which
-    carries a session id; the whole session_id field is dropped, and any other UUID is masked. Neither says
-    anything about the run."""
+    carries a session id; the whole session_id field is dropped, and any other UUID is masked. Timestamps are cut
+    to the date. None of this says anything about the run."""
+    text = re.sub(r'"ts": "(\d{4}-\d{2}-\d{2})T[0-9:]+"', r'"ts": "\1"', text)
     text = re.sub(r'\\"session_id\\":\\"[^"\\]*\\",?', "", text)
     return re.sub(r"[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}", "<id removed>", text)
 

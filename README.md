@@ -6,9 +6,9 @@
 
 BM25 plus Claude on **BRIGHT**, the public benchmark for retrieval that needs reasoning: the relevant document often shares almost no words with the question. No model is trained and no vectors are used. Everything runs on a laptop CPU, and Claude is called through headless Claude Code.
 
-The recipe is the one that took a RAG over the FDA Food Code from 49% to 93% hit@1 ([foodcode-rag](https://github.com/AlessandroTrimarco/foodcode-rag)), now measured on a third-party leaderboard with its official scorer.
+The idea is the one behind [foodcode-rag](https://github.com/AlessandroTrimarco/foodcode-rag), a RAG over the FDA Food Code: Claude adds context, BM25 retrieves, Claude Haiku reranks. There it took hit@1 from 49% to 88% without vectors (93% with them), with the context added to the documents; here it is added to the query, and the result is measured on a third-party leaderboard with its official scorer.
 
-**Result: 39.5 average nDCG@10 on the 12 short-document domains** (95% bootstrap interval 37.7 to 41.2), up from 14.5 for plain BM25 and 26.8 for BM25 with Claude-3-Opus reasoning (2024), the highest-ranked leaderboard entry whose listing names a Claude model (most recent entries do not name their LLM). On the public leaderboard that would be 12th of 113 entries, not submitted ([details](#where-it-would-sit-on-the-leaderboard)).
+**Result: 39.5 average nDCG@10 on the 12 short-document domains** (95% bootstrap interval 37.7 to 41.2), up from 14.5 for plain BM25 and 26.8 for BM25 with Claude-3-Opus reasoning (2024), the highest-ranked leaderboard entry whose listing names a Claude model (most recent entries do not name their LLM). On the public leaderboard that would place 12th on the 113-entry board, not submitted ([details](#where-it-would-sit-on-the-leaderboard)).
 
 The recipe is not new. [XRR2](https://github.com/jataware/XRR2) (rank 10, 40.3) does the same thing with no training and no vectors: GPT-4o expands the query, BM25 retrieves the top 100, Gemini 2.5 Flash reranks (39.7 with one rerank, 40.3 with a second rerank pass; its README notes that the Gemini preview model it used has been retired, so those numbers cannot be rerun exactly). What this repo adds is the same simple pipeline with a cheap current Claude model (Haiku 5.5, about USD 0.007 per query at list price), measured with the official scorer, ablated piece by piece, and landing within about one point of XRR2.
 
@@ -30,14 +30,16 @@ nDCG@10 (%) on the 12 short-document domains of BRIGHT, scored with the official
 
 The last row is the submitted system: the concatenated query as first stage, then the reranker. The rows above it are its ablations on the full 1,384 queries. The two RRF rows are first-stage alternatives that fuse separate BM25 runs with reciprocal-rank fusion (k=60) instead of searching with one concatenated query. RRF(original, Haiku search text) was the plan before the pilot. The second RRF row adds the concatenated-query run as a third input, to check whether fusing on top of concatenation helps; it does not (27.5, against 33.5 for the concatenated query alone), so neither RRF variant is used.
 
-| Group | BM25 | BM25 + Claude-3-Opus query | BM25 + Haiku 5.5 query | **+ Haiku 5.5 reranker** |
+| Group | BM25 | BM25, Claude-3-Opus text | BM25, original + Haiku 5.5 text | **+ Haiku 5.5 reranker** |
 |---|---:|---:|---:|---:|
 | StackExchange (7 domains) | 17.2 | 34.4 | 40.3 | **45.0** |
 | Coding (LeetCode, Pony) | 16.1 | 19.8 | 21.6 | **28.9** |
-| Math (AoPS, TheoremQA x2) | 7.2 | 13.7 | 25.5 | **33.6** |
+| Math (AoPS, TheoremQA x2) | 7.1 | 13.7 | 25.5 | **33.6** |
 | 10 domains unseen in the pilot | 13.1 | 24.7 | 31.2 | **37.6** |
 | All 12 domains | 14.5 | 26.8 | 33.5 | **39.5** |
 | Recall@50 of the first stage, avg | 31.6 | 46.8 | 59.1 | (ceiling: 59.1) |
+
+The two middle columns are different query constructions, as in the main table: the Claude-3-Opus column searches with the official reasoning text alone, the Haiku column with the original query followed by the Haiku text (the Haiku text alone scores 33.7).
 
 What each piece adds, with 95% paired-bootstrap intervals over queries ([`results/bootstrap.json`](results/bootstrap.json)):
 
@@ -47,7 +49,7 @@ What each piece adds, with 95% paired-bootstrap intervals over queries ([`result
 
 ### Where it would sit on the leaderboard
 
-Not submitted. On the [short-document leaderboard](https://brightbenchmark.github.io/) as checked on 2026-12-13 ([`results/leaderboard_snapshot.json`](results/leaderboard_snapshot.json)), 39.5 would be 12th of 113 entries: just below MRE-T1 (Forward AI Labs, 39.6, rank 11), just above RaDeR with Qwen reranking (39.2, rank 12 today), below XRR2 (40.3) and ReasonRank (40.8), and 12.7 points above BM25 with Claude-3-Opus reasoning (rank 27). The 95% interval (37.7 to 41.2) spans the entries ranked 9 to 16, so the honest reading is "somewhere between ranks 9 and 16". The interval comes from `brightr/bootstrap.py`, which averages unrounded per-query scores and gives 39.46; the table uses the official function, which rounds each domain to five decimals first, and gives 39.47. The top entries are far ahead: GRAIL 69.4, NVIDIA's NeMo Agentic Retrieval 50.9.
+Not submitted. On the [short-document leaderboard](https://brightbenchmark.github.io/) as checked on 2026-12-13 ([`results/leaderboard_snapshot.json`](results/leaderboard_snapshot.json)), 39.5 would place 12th on the 113-entry board: just below MRE-T1 (Forward AI Labs, 39.6, rank 11), just above RaDeR with Qwen reranking (39.2, rank 12 today), below XRR2 (40.3) and ReasonRank (40.8), and 12.7 points above BM25 with Claude-3-Opus reasoning (rank 27). The 95% interval (37.7 to 41.2) covers the entries ranked 9 to 16, so the honest reading is that the system would place somewhere between 9th and 17th (at 37.7 it would sit just below the 16th entry, 37.8). The interval comes from `brightr/bootstrap.py`, which averages unrounded per-query scores and gives 39.46; the table uses the official function, which rounds each domain to five decimals first, and gives 39.47. The top entries are far ahead: GRAIL 69.4, NVIDIA's NeMo Agentic Retrieval 50.9.
 
 **Tie handling.** RRF with k=10 produces many exact score ties, and pytrec_eval breaks ties by document id, while the system's own order breaks them by BM25 rank. An audit before publication found that the scored run and the submission file therefore disagreed on some queries. The fusion now returns strictly decreasing scores with ties broken by BM25 rank (fused sums that are equal in exact arithmetic, such as 1/12 + 1/60 = 1/15 + 1/30, also count as ties), so the scored run and `results/submission/` are the same ranking; a test checks this on the real files (`tests/test_offline.py`). Every number in this README and on the results page comes from the corrected code; `results/pilot.json` keeps the pilot-time record, made before the fix.
 
@@ -109,7 +111,7 @@ The plan was to fuse the original and the reasoned query with RRF. The pilot sho
 | RRF k=60 | 62.3 | 35.4 |
 | **RRF k=10 (chosen)** | **63.1** | **37.0** |
 
-These are the numbers after the tie-break correction. The choice was made with the earlier tie handling (LeetCode RRF k=10 was 38.0 then), and it still holds: RRF k=10 has the best two-domain mean (50.1, vs 49.0 for grade first and 48.8 for RRF k=60).
+These are the numbers after the tie-break correction. The choice was made with the earlier tie handling, and it still holds: RRF k=10 has the best two-domain mean (50.1, vs 49.0 for grade first and 48.8 for RRF k=60).
 
 **Reranker ablations** (paired subsets of the pilot, to stay inside the call budget; RRF k=10 unless noted):
 
@@ -120,7 +122,7 @@ These are the numbers after the tie-break correction. The choice was made with t
 | Reranker without the search text as hint vs with it | 25 | 66.7 vs 68.4 | 41.3 vs 40.0 |
 | Sonnet 5.5 reranker vs Haiku 5.5 reranker | 20 | 71.0 vs 70.0 | 42.9 vs 43.5 |
 
-Reading: on biology the reranker is almost useless without the reasoned first stage, because the relevant passages are not in the original top 50 at all (Recall@50 35.5%). On code the reranker alone already helps, and grading without fusion is even better there; fusion was kept because it protects the domains where the first stage is already strong. As reranker, Sonnet was +1.0 on biology and -0.6 on LeetCode at about 12 times the list price per call, so the cheaper Haiku was frozen. The hint (showing the reranker the search text) was frozen when it looked slightly better on both domains; after the tie-break correction it is +1.7 on biology and -1.3 on LeetCode on 25 queries each, so it is a wash, not a measured gain.
+Reading: on biology the reranker cannot make up for the first stage. On the original top 50 it lifts 15.8 to 21.4 (25.5 grade only), far below the 64.8 that the reasoned query reaches before any reranking, because most relevant passages are not in the original top 50 (Recall@50 35.5%). On code the reranker alone already helps, and grading without fusion is even better there; fusion was kept because it protects the domains where the first stage is already strong. As reranker, Sonnet was +1.0 on biology and -0.6 on LeetCode at about 12 times the list price per call, so the cheaper Haiku was frozen. The hint (showing the reranker the search text) was frozen when it looked slightly better on both domains; after the tie-break correction it is +1.7 on biology and -1.3 on LeetCode on 25 queries each, so it is a wash, not a measured gain.
 
 ## Cost
 
@@ -136,7 +138,7 @@ Every call is in [`results/llm_calls.jsonl`](results/llm_calls.jsonl) and summar
 
 - Per query: 1.2 calls, about 14 s of model time (two calls run in parallel, so about 7 s of wall time), USD 0.0074 at list price. The runs used a Claude subscription through `claude -p`, so the list price is what the same tokens would cost on the API, not money spent.
 - Budget: 2,000 calls, 1,954 used. In addition, 315 attempts were refused by Claude Code before reaching the model (a subscription usage-limit window on 2026-12-13, zero tokens, zero model time); they are logged but not counted, and the affected queries were rerun later. The runner now stops at the first such refusal instead of walking through the queue.
-- Wall time: about 4 hours in total for the pilot and the full run, including time spent waiting for a busy shared machine before building the largest indexes. BM25 itself is cheap: indexing takes 2 s (Pony, 8k documents) to about 5 minutes (LeetCode, 414k documents) on an i5 laptop CPU, and a query takes 7 to 375 ms.
+- Wall time: about 4 hours in total for the pilot and the full run, including time spent waiting for a busy shared machine before building the largest indexes. BM25 itself is cheap ([`results/bm25_timing.json`](results/bm25_timing.json)): in the baseline run, indexing took 1.7 s (Pony, 7,894 documents) to 265 s (LeetCode, 413,932 documents) on an i5 laptop CPU, and an original query took 7 to 376 ms. The reasoned queries are longer and slower (up to 853 ms per query on LeetCode in the full run, which shared the machine with other work).
 
 ## Limits
 
@@ -183,8 +185,9 @@ brightr/ablations.py  pilot tables
 brightr/report.py     results/*.json and the table above
 brightr/bootstrap.py  paired bootstrap intervals
 brightr/site.py       copies the page's numbers from results/ to site/data/results.json
+brightr/timing.py     copies the BM25 timings from the run logs to results/bm25_timing.json
 cache/                Haiku search texts and reranker grades for every query (rebuild without model calls)
-results/              scores, pilot ablations, bootstrap, call log, leaderboard snapshot, submission run (top 100 per query)
+results/              scores, pilot ablations, bootstrap, call log, leaderboard snapshot, BM25 timings, submission run (top 100 per query)
 site/                 the static results page (GitHub Pages); index.html at the root redirects to it
 ```
 

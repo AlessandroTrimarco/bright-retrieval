@@ -49,16 +49,18 @@ function systemsTable(d) {
   const body = d.systems.map((s) => `<tr class="${s.main ? "main" : ""}"><td>${esc(s.label)}</td>${s.domains.map((v) => `<td>${f1(v)}</td>`).join("")}<td><b>${f1(s.avg12)}</b></td></tr>`).join("");
   $("#systems").innerHTML = head + `<tbody>${body}</tbody>`;
 
+  // The reranker only reorders the top 50, so its Recall@50 is the first stage's: shown as the ceiling, not as a gain.
+  const cell = (v, i, k) => (i !== 3 ? f1(v) : k === "recall50" ? `<span class="ceil">(ceiling: ${f1(v)})</span>` : `<b>${f1(v)}</b>`);
   const pick = ["bm25_original", "bm25_claude3opus", "bm25_haiku_concat", "rerank_haiku_concat_hint"];
   const S = Object.fromEntries(d.systems.map((s) => [s.key, s]));
-  const cols = ["BM25", "+ Claude-3-Opus query", "+ Haiku 5.5 query", "+ Haiku 5.5 reranker"];
+  const cols = ["BM25", "BM25, Claude-3-Opus text", "BM25, original + Haiku 5.5 text", "+ Haiku 5.5 reranker"];
   const rows = [
     ["StackExchange (7 domains)", "stackexchange"], ["Coding (LeetCode, Pony)", "coding"],
     ["Math (AoPS, TheoremQA x2)", "math"], ["10 domains unseen in the pilot", "unseen10"],
     ["All 12 domains", "avg12"], ["Recall@50 of the first stage", "recall50"],
   ];
   $("#groups").innerHTML = `<thead><tr><th>Group</th>${cols.map((c) => `<th>${esc(c)}</th>`).join("")}</tr></thead><tbody>` +
-    rows.map(([lbl, k]) => `<tr><td>${esc(lbl)}</td>${pick.map((p, i) => `<td>${i === 3 ? "<b>" : ""}${f1(S[p][k])}${i === 3 ? "</b>" : ""}</td>`).join("")}</tr>`).join("") +
+    rows.map(([lbl, k]) => `<tr><td>${esc(lbl)}</td>${pick.map((p, i) => `<td>${cell(S[p][k], i, k)}</td>`).join("")}</tr>`).join("") +
     `</tbody>`;
 }
 
